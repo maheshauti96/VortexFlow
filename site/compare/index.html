@@ -3,112 +3,158 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VortexFlow vs Cmd-Tab, Dory, AltTab, and the rest</title>
-  <meta name="description" content="VortexFlow vs Cmd-Tab, AltTab, DockDoor, Dory, and other Mac window switchers. A spiral at the pointer. Free and open source under MIT.">
+  <title>VortexFlow compared with AltTab, DockDoor and others</title>
+  <meta name="description" content="How VortexFlow differs from Command-Tab, AltTab, BetterCmdTab, DockDoor, Dory, rcmd and other Mac window switchers, with sources, and when to pick one of them.">
   <link rel="canonical" href="https://vortexflow.io/compare/">
+  <!-- site:head -->
   <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
-  <meta name="theme-color" content="#f6f4f1">
-  <meta property="og:site_name" content="VortexFlow">
-  <meta property="og:title" content="VortexFlow vs Cmd-Tab, Dory, AltTab, and the rest">
-  <meta property="og:description" content="VortexFlow vs Cmd-Tab, AltTab, DockDoor, Dory, and other Mac window switchers. A spiral at the pointer. Free and open source under MIT.">
-  <meta property="og:url" content="https://vortexflow.io/compare/">
-  <meta property="og:type" content="website">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:title" content="VortexFlow vs Cmd-Tab, Dory, AltTab, and the rest">
-  <meta name="twitter:description" content="VortexFlow vs Cmd-Tab, AltTab, DockDoor, Dory, and other Mac window switchers. A spiral at the pointer. Free and open source under MIT.">
-  <meta property="og:image" content="https://vortexflow.io/img/og-image.png?v=4">
-  <meta property="og:image:alt" content="Find the right window. Don't leave the pointer.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://vortexflow.io/img/og-image.png?v=4">
+  <meta name="theme-color" content="#f6f8fc">
   <meta name="color-scheme" content="light dark">
   <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
-  <link rel="stylesheet" href="/css/site.css?v=20">
+  <link rel="stylesheet" href="/css/site.css?v=10202e96">
+  <script src="/js/site.js?v=a57eeaa7" defer></script>
+  <!-- /site:head -->
+  <meta property="og:site_name" content="VortexFlow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VortexFlow compared with AltTab, DockDoor and others">
+  <meta property="og:description" content="How VortexFlow differs from Command-Tab, AltTab, BetterCmdTab, DockDoor, Dory, rcmd and other Mac window switchers, with sources, and when to pick one of them.">
+  <meta property="og:url" content="https://vortexflow.io/compare/">
+  <meta property="og:image" content="https://vortexflow.io/img/app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The VortexFlow spiral: ten open windows arranged around the pointer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VortexFlow compared with AltTab, DockDoor and others">
+  <meta name="twitter:description" content="How VortexFlow differs from Command-Tab, AltTab, BetterCmdTab, DockDoor, Dory, rcmd and other Mac window switchers, with sources, and when to pick one of them.">
+  <meta name="twitter:image" content="https://vortexflow.io/img/app/share.jpg">
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="/" aria-label="VortexFlow home">
-      <img src="/img/mark.svg?v=3" width="24" height="24" alt=""><span>VortexFlow</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="/blog/">Blog</a>
-      <a href="/case-studies/">Case studies</a>
-      <a href="/compare/">Compare</a>
+  <!-- site:header -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt=""><span>VortexFlow</span></a>
+      <div class="nav-links">
+        <a href="/#search">Search</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/#new">What's new</a>
+        <a href="/compare/" aria-current="page">Compare</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="nav-icon nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener" aria-label="VortexFlow on GitHub" title="VortexFlow on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="nav-icon theme-toggle" type="button" data-theme-toggle aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/">Download</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
-    <a class="btn btn-download" href="/download/">Download</a>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
+      <a href="/#search">Search</a>
+      <a href="/#layouts">Layouts</a>
+      <a href="/#new">What's new</a>
+      <a href="/compare/" aria-current="page">Compare</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    </nav>
   </header>
-  <main class="page">
-    <p class="eyebrow">Compare</p>
-    <h1>A spiral at the pointer, not another Cmd-Tab.</h1>
-    <p class="lead">Window switchers for Mac are a crowded shelf. Almost all of them replace Cmd-Tab, and most of them are for everyone. VortexFlow is not. It is a spiral around the pointer for people who already have too many windows.</p>
+  <!-- /site:header -->
+  <main id="main" class="page wide">
+    <h1>VortexFlow and the other window switchers</h1>
+    <p class="lead">There are good ones, and several are free. The difference here is where it opens: press a mouse button and every window appears around your pointer.</p>
 
-    <h2>Summary</h2>
-    <div class="compare-wrap">
-      <table class="compare">
+    <h2 id="which">Which one to use</h2>
+    <dl class="setup picks">
+      <div><dt>VortexFlow</dt><dd>Your hand is usually on the mouse, and you have many windows and tabs open in the same few apps.</dd></div>
+      <div><dt>AltTab</dt><dd>You want Option-Tab with a picture of every window, the way Windows does it. It is mature and widely used.</dd></div>
+      <div><dt>BetterCmdTab</dt><dd>You want to keep pressing Command-Tab and have it do more: windows, tabs, tiling. Also free and open source.</dd></div>
+      <div><dt>DockDoor</dt><dd>You already go to the Dock and want to see an app's windows when you point at it.</dd></div>
+      <div><dt>Dory</dt><dd>You want a middle click to bring up apps, and apps are enough.</dd></div>
+      <div><dt>Nothing</dt><dd>You have six windows open. Command-Tab, and the up arrow, will do.</dd></div>
+    </dl>
+
+    <h2 id="table">Side by side</h2>
+    <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="table">
+      <table class="compare compare-apps">
         <thead>
-          <tr>
-            <th scope="col">Feature</th>
-            <th scope="col" class="us">VortexFlow</th>
-            <th scope="col">AltTab</th>
-            <th scope="col">DockDoor</th>
-            <th scope="col">Contexts / Witch</th>
-            <th scope="col">Cmd-Tab</th>
-          </tr>
+          <tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Open source</th><th scope="col">What it lists</th><th scope="col">Finds browser tabs</th><th scope="col">Window previews</th><th scope="col">Opens from a mouse button</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Price</th><td class="us yes">Free</td><td class="yes">Free (Pro paid)</td><td class="yes">Free</td><td class="no">Paid</td><td class="yes">Built in</td></tr>
-          <tr><th scope="row">Open source</th><td class="us yes">Yes · MIT</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">No</td><td class="no">No</td></tr>
-          <tr><th scope="row">Switches windows, not apps</th><td class="us yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">Apps only</td></tr>
-          <tr><th scope="row">Opens at the pointer, from a mouse button</th><td class="us yes">Yes · any button</td><td class="no">Keyboard</td><td class="no">Dock hover</td><td class="no">Keyboard</td><td class="no">Keyboard</td></tr>
-          <tr><th scope="row">Browser tabs as cards, searchable</th><td class="us yes">Yes · host and path</td><td class="no">No</td><td class="no">No</td><td class="no">Witch, some apps</td><td class="no">No</td></tr>
-          <tr><th scope="row">Same-app windows told apart by site icon</th><td class="us yes">Yes</td><td class="no">No</td><td class="no">No</td><td class="no">No</td><td class="no">No</td></tr>
-          <tr><th scope="row">Also works from a shortcut</th><td class="us yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr class="us"><th scope="row">VortexFlow</th><td>Free</td><td>MIT</td><td>Windows, tabs and apps</td><td>Yes: Chrome, Safari, Edge, Brave, Chromium, Arc, Comet</td><td>In Grid, Strip and List</td><td>Yes, any button</td></tr>
+          <tr><th scope="row">Command-Tab<span class="sources"><a href="https://www.macrumors.com/how-to/macos-app-switcher-tips-hidden-tricks/" rel="noopener" aria-label="Command-Tab: source">source</a></span></th><td>Part of macOS</td><td>No</td><td>Apps, then one app's windows with the up arrow</td><td>No</td><td>In that window view</td><td>No</td></tr>
+          <tr><th scope="row">AltTab<span class="sources"><a href="https://alt-tab.app/pricing" rel="noopener" aria-label="AltTab: pricing">pricing</a>, <a href="https://github.com/lwouis/alt-tab-macos/issues/5155" rel="noopener" aria-label="AltTab: tabs">tabs</a>, <a href="https://github.com/lwouis/alt-tab-macos/issues/641" rel="noopener" aria-label="AltTab: mouse">mouse</a></span></th><td>Free. Pro from $9.99, once</td><td>GPL-3.0</td><td>Windows</td><td>No. Search by title is in Pro</td><td>Yes</td><td>No. Trackpad gestures</td></tr>
+          <tr><th scope="row">BetterCmdTab<span class="sources"><a href="https://github.com/rokartur/BetterCmdTab" rel="noopener" aria-label="BetterCmdTab: source">source</a></span></th><td>Free</td><td>GPL-3.0</td><td>Windows</td><td>Yes, 11 apps</td><td>Yes</td><td>No</td></tr>
+          <tr><th scope="row">Better Window Switcher<span class="sources"><a href="https://betterwindowswitcher.com" rel="noopener" aria-label="Better Window Switcher: source">source</a></span></th><td>$19.99, once</td><td class="unknown">Not stated</td><td>Windows and tabs</td><td>Yes, 7 browsers</td><td>Yes</td><td>No. Trackpad gestures</td></tr>
+          <tr><th scope="row">Contexts<span class="sources"><a href="https://contexts.co" rel="noopener" aria-label="Contexts: source">source</a>, <a href="https://alt-tab.app/vs/contexts" rel="noopener" aria-label="Contexts: per AltTab">per AltTab</a></span></th><td>$9.99</td><td>No</td><td>Windows</td><td class="unknown">Not stated. Searches titles</td><td>Of the selected window</td><td>No</td></tr>
+          <tr><th scope="row">DockDoor<span class="sources"><a href="https://dockdoor.net" rel="noopener" aria-label="DockDoor: source">source</a>, <a href="https://github.com/ejbills/DockDoor/issues/1767" rel="noopener" aria-label="DockDoor: tabs">tabs</a>, <a href="https://github.com/ejbills/DockDoor/issues/474" rel="noopener" aria-label="DockDoor: mouse">mouse</a></span></th><td>Free. A separate Pro app is $20</td><td>GPL-3.0</td><td>Windows</td><td>No. Searches windows</td><td>Yes</td><td>Point at the Dock. No button</td></tr>
+          <tr><th scope="row">Dory<span class="sources"><a href="https://apps.apple.com/us/app/id6746273626" rel="noopener" aria-label="Dory: source">source</a></span></th><td>$9.99</td><td class="unknown">Not stated</td><td>Apps</td><td class="unknown">Not stated</td><td class="unknown">Not stated</td><td>Yes, middle click</td></tr>
+          <tr><th scope="row">HyperSwitch<span class="sources"><a href="https://bahoom.com/hyperswitch" rel="noopener" aria-label="HyperSwitch: source">source</a>, <a href="https://alt-tab.app/vs/hyperswitch" rel="noopener" aria-label="HyperSwitch: per AltTab">per AltTab</a></span></th><td>Free</td><td>No</td><td>Windows</td><td>No</td><td>Yes</td><td>No</td></tr>
+          <tr><th scope="row">Kycle<span class="sources"><a href="https://kycle.app" rel="noopener" aria-label="Kycle: source">source</a></span></th><td>Free</td><td>GPL-3.0</td><td>Windows</td><td>No. Searches titles</td><td>Yes</td><td class="unknown">Not stated</td></tr>
+          <tr><th scope="row">Raycast<span class="sources"><a href="https://manual.raycast.com/navigation" rel="noopener" aria-label="Raycast: source">source</a>, <a href="https://alt-tab.app/vs/raycast" rel="noopener" aria-label="Raycast: per AltTab">per AltTab</a></span></th><td>Free for this feature</td><td>No</td><td>Windows</td><td>Not built in</td><td>No, a text list</td><td>No</td></tr>
+          <tr><th scope="row">rcmd<span class="sources"><a href="https://lowtechguys.com/rcmd" rel="noopener" aria-label="rcmd: source">source</a></span></th><td>Free. Pro is €15, once</td><td class="unknown">Not stated</td><td>Apps and windows</td><td>Yes, in Pro, 7 browsers</td><td>Yes. Live ones in Pro</td><td>No</td></tr>
+          <tr><th scope="row">Witch<span class="sources"><a href="https://manytricks.com/witch/" rel="noopener" aria-label="Witch: source">source</a>, <a href="https://alt-tab.app/vs/witch" rel="noopener" aria-label="Witch: per AltTab">per AltTab</a></span></th><td>$14</td><td>No</td><td>Apps, windows and tabs</td><td>In apps with standard Mac tabs</td><td>Yes, on demand</td><td class="unknown">Not stated</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="compare-note">Based on each product's public documentation in September 2026. Things change; check the vendor's site before deciding, and <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">tell us</a> if a cell is wrong.</p>
+    <p class="compare-note">Checked on 25 December 2026 against each product's own pages, linked in the table. Where those did not say and AltTab's comparison page did, the link says so. "Not stated" means we could not find out, not that the answer is no. We have not tested these apps side by side. If a cell is wrong, <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">tell us</a> and we will fix it.</p>
 
-    <h2>Cmd-Tab, Cmd-`, Mission Control</h2>
-    <p>Cmd-Tab switches applications, not windows. Five Chrome windows are still one Chrome. Cmd-` cycles windows of the current app in the current Space, and skips fullscreen. Mission Control shows everything as stamps. None of them start from the pointer.</p>
+    <h2 id="built-in">What macOS already does</h2>
+    <p>Command-Tab lists apps. Press the up arrow on one and it shows that app's windows. Command-` steps through the windows of the app you are in. Mission Control spreads everything out. Tiling is built in, and in macOS 26 <a href="https://www.apple.com/sg/os/pdf/All_New_Features_macOS_Tahoe_Sept_2025.pdf" rel="noopener">Spotlight can search windows and tabs</a>. If one of those already works for you, you do not need this.</p>
 
-    <h2>Dory</h2>
-    <p>Dory is the closest <em>feel</em> on the mouse: a button overlay, radial layouts, a letter to jump. A CNET review put the limit in the cons: it does not handle individual windows or browser tabs. VortexFlow is the spiral of <em>windows</em> that question was asking for.</p>
+    <h2 id="not-yet">What VortexFlow does not do</h2>
+    <ul>
+      <li>It is not notarized, so the first launch takes a trip to System Settings. <a href="/download/#gatekeeper">Why, and what to do</a>.</li>
+      <li>You cannot install it with Homebrew.</li>
+      <li>VoiceOver support is incomplete.</li>
+      <li>Tab search does not cover Firefox, Vivaldi, Opera or Zen. rcmd covers the first two, in its paid version.</li>
+      <li>Spiral and Circular show icons, not pictures of windows. Grid, Strip and List can show both.</li>
+    </ul>
 
-    <h2>AltTab</h2>
-    <p>The default keyboard window switcher. Live thumbnails, Option-Tab. Search is a Pro feature. It is not a spiral at the cursor, and not extra-button detection. If you want Windows Alt-Tab on a Mac, use AltTab.</p>
+    <h2 id="code">Who can read the code</h2>
+    <p>A window switcher can see a lot, so it is fair to ask what it does with it. AltTab, BetterCmdTab, DockDoor and Kycle publish their source, and so do we. Ours is <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">on GitHub</a> under the MIT license, and the <a href="/privacy/">privacy page</a> lists what is kept and what is sent.</p>
 
-    <h2>BetterCmdTab</h2>
-    <p>A complete Cmd-Tab replacement: search, launch, tab drill-in, tiling. Still a Cmd-Tab replacement. It is not a spiral at the pointer. No Detect Button, no site-favicon compositing, no web/assistant fallback in the same overlay.</p>
-
-    <h2>DockDoor</h2>
-    <p>Live previews when you hover the Dock. Excellent at "which of the ten Safari windows." The overlay lives on the Dock. You still travel to the Dock.</p>
-
-    <h2>Witch, Contexts, Hop, Raycast, WOS</h2>
-    <p>Witch is explicit: "⌘-Tab Everything." Contexts collects usage metrics. Hop is a visual Alt-Tab. Raycast's window switcher is a text list. WOS reinvents Cmd-Tab for tabs-as-first-class. All keyboard-first. None of them are a spiral of every window and tab at the cursor that also works from a shortcut.</p>
-
-    <h2>Price, and who can read the code</h2>
-    <p>Most of the shelf above is paid, closed, or both, and a window switcher is exactly the kind of tool that sees everything on your screen. AltTab and DockDoor are open source. So is VortexFlow: MIT-licensed, no paid tier, no account, and the <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">whole source on GitHub</a>. If the comparison you actually care about is "what does this thing do with my windows," that is the one you can settle yourself.</p>
-
-    <h2>What VortexFlow will not claim</h2>
-    <p>We are not the only window switcher, the only search, the only private one, or the only open one. We are the spiral at the cursor, for any mouse and any keyboard, with extra-button detection, favicon compositing so same-app windows don't look the same, tab search by host and path including other Spaces, and a web/assistant fallback when nothing local matches.</p>
-
-    <p><a class="btn btn-primary" href="/download/">Download VortexFlow</a> <a class="btn btn-ghost" href="https://github.com/maheshauti96/VortexFlow" rel="noopener">View on GitHub</a></p>
+    <p class="actions"><a class="btn btn-primary btn-lg" href="/download/">Download for Mac</a> <a class="more" href="/#layouts">See the layouts</a></p>
   </main>
+  <!-- site:footer -->
   <footer class="footer">
-    <div class="footer-inner">
-      <div>© 2026 VortexFlow</div>
-      <nav>
-        <a href="/">Home</a>
+    <div class="footer-in">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt="" loading="lazy"><span>VortexFlow</span></a>
+        <p>A window switcher for the Mac. Free, open source, MIT license.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-0">
+        <h2 id="footer-0">Product</h2>
+        <a href="/download/">Download</a>
+        <a href="/#new">What's new</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/compare/" aria-current="page">Compare</a>
+        <a href="/permissions/">Permissions</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-1">
+        <h2 id="footer-1">Read</h2>
         <a href="/blog/">Blog</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/download/#release-2-1">Release notes</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-2">
+        <h2 id="footer-2">Project</h2>
+        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Report a problem</a>
+        <a href="/download/#source">Build it yourself</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-3">
+        <h2 id="footer-3">Small print</h2>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://maheshauti.com/" rel="noopener">Built by Mahesh Auti</a>
+        <a href="/license/">License</a>
       </nav>
     </div>
+    <div class="footer-end">
+      <p>&copy; 2026 VortexFlow contributors. Built by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>.</p>
+      <p>Other app names and icons belong to their owners and are shown as examples.</p>
+    </div>
   </footer>
-  <script src="/js/site.js?v=20"></script>
+  <!-- /site:footer -->
 </body>
 </html>

@@ -1,299 +1,562 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>VortexFlow — Free macOS Window Switcher (Open Source)</title>
-    <meta name="description" content="A free, open-source macOS window switcher. Windows, tabs, and pinned favorites from a mouse button or a shortcut. MIT license, no account, no telemetry.">
-    <link rel="canonical" href="https://vortexflow.io/">
-    <meta property="og:site_name" content="VortexFlow">
-    <meta property="og:title" content="VortexFlow — Free macOS Window Switcher (Open Source)">
-    <meta property="og:description" content="A free, open-source macOS window switcher. Windows, tabs, and pinned favorites from a mouse button or a shortcut.">
-    <meta property="og:url" content="https://vortexflow.io/">
-    <meta property="og:image" content="https://vortexflow.io/img/og-image.png?v=4">
-    <meta property="og:image:alt" content="Find the right window. Don't leave the pointer.">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:type" content="website">
-    <meta name="twitter:title" content="VortexFlow — Free macOS Window Switcher (Open Source)">
-    <meta name="twitter:description" content="A free, open-source macOS window switcher. Windows, tabs, and pinned favorites from a mouse button or a shortcut. MIT license, no account, no telemetry.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://vortexflow.io/img/og-image.png?v=4">
-    <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
-    <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
-    <meta name="theme-color" content="#f6f4f1">
-    <meta name="color-scheme" content="light dark">
-    <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
-    <link rel="stylesheet" href="/css/site.css?v=21">
-    <script type="application/ld+json">{
-      "@context": "https://schema.org",
-      "@graph": [
-      {
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VortexFlow | Window and tab switcher for Mac</title>
+  <meta name="description" content="Switch Mac windows and tabs with one gesture. Adaptive Aurora lights up each selection with colors from its app icon. Free and open source.">
+  <link rel="canonical" href="https://vortexflow.io/">
+  <meta property="og:site_name" content="VortexFlow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vortexflow.io/">
+  <meta property="og:title" content="VortexFlow | Window and tab switcher for Mac">
+  <meta property="og:description" content="Switch Mac windows and tabs with one gesture. Adaptive Aurora lights up each selection with colors from its app icon. Free and open source.">
+  <meta property="og:image" content="https://vortexflow.io/img/app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VortexFlow open on a Mac: windows arranged in a spiral around the pointer. Don't leave the pointer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VortexFlow | Window and tab switcher for Mac">
+  <meta name="twitter:description" content="Switch Mac windows and tabs with one gesture. Adaptive Aurora lights up each selection with colors from its app icon. Free and open source.">
+  <meta name="twitter:image" content="https://vortexflow.io/img/app/share.jpg">
+  <!-- site:head -->
+  <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="color-scheme" content="light dark">
+  <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
+  <link rel="stylesheet" href="/css/site.css?v=10202e96">
+  <script src="/js/site.js?v=a57eeaa7" defer></script>
+  <!-- /site:head -->
+  <link rel="stylesheet" href="/css/showcase.css?v=e32d3b56">
+  <script src="/js/vortex-glass.js?v=5d0bce2e" defer></script>
+  <script src="/js/vortex-spiral.js?v=5cb8d541" defer></script>
+  <script src="/js/showcase.js?v=e94fe58e" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "WebSite",
+      "@id": "https://vortexflow.io/#website",
       "name": "VortexFlow",
-      "url": "https://vortexflow.io/"
-      },
-      {
+      "url": "https://vortexflow.io/",
+      "publisher": {
+        "@id": "https://vortexflow.io/#organization"
+      }
+    },
+    {
       "@type": "Organization",
+      "@id": "https://vortexflow.io/#organization",
       "name": "VortexFlow",
       "url": "https://vortexflow.io/",
-      "logo": "https://vortexflow.io/img/mark.svg?v=3",
-      "sameAs": ["https://github.com/maheshauti96/VortexFlow"]
+      "logo": "https://vortexflow.io/img/app-icon.png",
+      "founder": {
+        "@type": "Person",
+        "name": "Mahesh Auti",
+        "url": "https://maheshauti.com/"
       },
-      {
+      "sameAs": [
+        "https://github.com/maheshauti96/VortexFlow"
+      ]
+    },
+    {
       "@type": "SoftwareApplication",
+      "@id": "https://vortexflow.io/#app",
       "name": "VortexFlow",
-      "alternateName": "VortexFlow window switcher",
-      "operatingSystem": "macOS 15",
-      "applicationCategory": "UtilitiesApplication",
+      "description": "A free, open source window switcher for the Mac. Press a mouse button and every open window appears around the pointer.",
       "url": "https://vortexflow.io/",
-      "downloadUrl": "https://github.com/maheshauti96/VortexFlow/releases/latest",
+      "image": "https://vortexflow.io/img/app/share.jpg",
+      "screenshot": [
+        "https://vortexflow.io/img/app/spiral-dark.jpg",
+        "https://vortexflow.io/img/app/grid-dark.jpg"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 15 or later",
+      "softwareVersion": "2.1.0",
+      "fileSize": "7.1 MB",
+      "downloadUrl": "https://vortexflow.io/downloads/Vortexflow-2.1.0.dmg",
       "installUrl": "https://vortexflow.io/download/",
-      "softwareVersion": "1.0.1",
+      "releaseNotes": "https://vortexflow.io/download/#release-2-1",
       "license": "https://opensource.org/license/mit",
       "isAccessibleForFree": true,
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
-      "description": "A free, open-source macOS window switcher. Windows, tabs, and pinned favorites from a mouse button or a keyboard shortcut.",
-      "image": "https://vortexflow.io/img/og-image.png?v=4"
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
-      {
+      "publisher": {
+        "@id": "https://vortexflow.io/#organization"
+      }
+    },
+    {
       "@type": "SoftwareSourceCode",
       "name": "VortexFlow",
       "codeRepository": "https://github.com/maheshauti96/VortexFlow",
       "programmingLanguage": "Swift",
+      "runtimePlatform": "macOS",
       "license": "https://opensource.org/license/mit",
-      "runtimePlatform": "macOS"
+      "targetProduct": {
+        "@id": "https://vortexflow.io/#app"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://vortexflow.io/#film-video",
+      "name": "Adaptive Aurora in VortexFlow 2.1",
+      "description": "Watch the glow change as the pointer moves from Slack to Finder, Notes, Music and Chrome. Release to switch windows or type to find the release brief.",
+      "thumbnailUrl": "https://vortexflow.io/media/vortexflow-film-poster.jpg",
+      "contentUrl": "https://vortexflow.io/media/vortexflow-film.mp4",
+      "uploadDate": "2026-12-26T00:00:00+00:00",
+      "duration": "PT22S",
+      "width": 1920,
+      "height": 1080,
+      "inLanguage": "en",
+      "isFamilyFriendly": true,
+      "about": {
+        "@id": "https://vortexflow.io/#app"
       },
-      {
+      "publisher": {
+        "@id": "https://vortexflow.io/#organization"
+      }
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "How do mouse and keyboard activation work?", "acceptedAnswer": {"@type": "Answer", "text": "Tap to leave the switcher open, or hold and release to switch. Choose a mouse button or keyboard shortcut in Settings. The previous window is preselected, using per-window recency."}},
-        {"@type": "Question", "name": "What can I pin?", "acceptedAnswer": {"@type": "Answer", "text": "Links, apps, and keyboard shortcuts can be pinned into the spiral and reordered by dragging. Separately, you can choose running apps to always show first; their windows retain recency ordering."}},
-        {"@type": "Question", "name": "Which windows and tabs can I find?", "acceptedAnswer": {"@type": "Answer", "text": "Search by title, app, site, or URL path. Supported tab providers include Chrome, Safari, Edge, Brave, Arc, Comet, Chromium, and Apple Terminal. If windows and tabs do not match, installed applications can appear."}},
-        {"@type": "Question", "name": "What permissions do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Grant only the permissions for the features you want. Icon View needs no Screen Recording. Strip, Grid, and List can show window previews; Spiral and Circular use icons."}},
-        {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. VortexFlow is open source under the MIT license. There is no paid tier, no trial, no license key, and no account."}},
-        {"@type": "Question", "name": "Why does macOS say the developer can't be verified?", "acceptedAnswer": {"@type": "Answer", "text": "That sheet is expected for an open-source download Apple has not notarized. Open System Settings, Privacy and Security, and choose Open Anyway. You do it once. Or build from source, and the sheet never appears."}}
+        {
+          "@type": "Question",
+          "name": "How do I open it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press the mouse wheel. macOS asks you to allow Input Monitoring first, so VortexFlow can notice the press. For another button, open Settings, choose Detect Button and press the one you want. A keyboard shortcut does the same job. Hold and let go to switch, or tap to keep it open and look around."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still middle-click links?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VortexFlow takes the button you give it, so a wheel click no longer reaches the app underneath. You can let chosen apps keep it, such as your browser or a design tool, or use a side button instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which browsers can it search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It searches tabs in Chrome, Safari, Edge, Brave, Arc, Comet and Chromium, and tabs in Terminal. Windows from any other browser still appear as cards, but their tabs are not searched yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it need Screen Recording?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for the default layout. Spiral and Circular show icons. Grid, Strip, List and the picture in a card's right-click menu can show what is in a window, and macOS calls that Screen Recording. If you say no, they show icons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about private windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They get a badge, and their site icons are never fetched. There is also a setting that keeps the switcher out of screenshots."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does macOS say it cannot verify the developer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The download is signed but not notarized. Notarizing needs a paid Apple developer account, and the developer has not done it. You approve the app once in System Settings, or build it yourself and never see the question."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is open source under the MIT license. There is no paid version, no trial and no account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is missing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You cannot install it with Homebrew, VoiceOver support is incomplete, and tab search does not cover Firefox, Vivaldi, Opera or Zen."
+          }
+        }
       ]
-      }
-      ]
-      }</script>
-    <link rel="stylesheet" href="/css/showcase.css?v=11">
-    <script src="/js/site.js?v=20" defer>
-    </script>
-    <script src="/js/vortex-glass.js?v=1" defer></script>
-    <script src="/js/vortex-spiral.js?v=22" defer>
-    </script>
-    <script src="/js/showcase.js?v=8" defer>
-    </script>
-  </head>
-  <body class="showcase-page spiral-revision">
-  <script>document.body.dataset.appearance=document.documentElement.dataset.theme==="dark"?"dark":"light";</script>
+    }
+  ]
+}
+  </script>
+</head>
+<body class="home">
+  <!-- site:header -->
   <a class="skip" href="#main">Skip to content</a>
-  <nav id="nav" class="nav" aria-label="Primary">
-    <div class="wrap nav-in">
-      <a class="mark" href="/"><img src="/img/mark.svg?v=3" width="26" height="26" alt=""><span>VortexFlow</span></a>
-      <div class="desktop-links"><a href="#product-demo">The spiral</a><a href="/compare/">Compare</a><a href="/blog/">Blog</a><a href="/case-studies/">Case studies</a><a class="nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub<span class="btn-count" data-stars></span></a></div>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
-      <a class="btn btn-primary nav-cta" href="/download/">Download</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="/" aria-current="page"><img src="/img/mark-80.png" width="28" height="28" alt=""><span>VortexFlow</span></a>
+      <div class="nav-links">
+        <a href="/#search">Search</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/#new">What's new</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="nav-icon nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener" aria-label="VortexFlow on GitHub" title="VortexFlow on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="nav-icon theme-toggle" type="button" data-theme-toggle aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/">Download</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-    </div>
-    <div id="mobile-menu" class="mobile-menu" hidden>
-      <a href="#product-demo">See the spiral</a><a href="/compare/">Compare</a><a href="/blog/">Blog</a><a href="/case-studies/">Case studies</a><a href="#features">Pins &amp; window actions</a><a href="#open-source">Free &amp; open source</a><a href="#privacy">Privacy &amp; questions</a><a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub ↗</a>
-    </div>
-  </nav>
+    </nav>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
+      <a href="/#search">Search</a>
+      <a href="/#layouts">Layouts</a>
+      <a href="/#new">What's new</a>
+      <a href="/compare/">Compare</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+  <!-- /site:header -->
   <main id="main">
-    <section id="top" class="flow-hero" aria-labelledby="hero-h">
-      <div class="wrap hero-grid">
+
+    <section id="top" class="hero" aria-labelledby="hero-h">
+      <div class="hero-in">
         <div class="hero-copy">
-          <p class="overline">A macOS window switcher</p>
-          <h1 id="hero-h">VortexFlow — find the right window.<br> <span>Don't leave the pointer.</span></h1>
-          <p class="hero-lede">VortexFlow is a free, open-source macOS window switcher. Windows, tabs, and pinned favorites from a mouse button or a shortcut.</p>
+          <a class="release-link" href="#aurora"><span>2.1</span> Try Adaptive Aurora <span aria-hidden="true">↗</span></a>
+          <h1 id="hero-h">Every window.<br><em>One gesture.</em></h1>
+          <p class="hero-lede">Hold a mouse button to see your Mac windows. Point to one and watch the glow pick up its app’s colors. Release to switch.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="/downloads/Vortexflow-1.0.1.dmg" data-download rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M7.25 1a.75.75 0 0 1 1.5 0v7.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 1 1 1.06-1.06l2.22 2.22V1ZM2.5 11.75a.75.75 0 0 0-1.5 0v1.5A1.75 1.75 0 0 0 2.75 15h10.5A1.75 1.75 0 0 0 15 13.25v-1.5a.75.75 0 0 0-1.5 0v1.5a.25.25 0 0 1-.25.25H2.75a.25.25 0 0 1-.25-.25v-1.5Z"/></svg>Download for macOS</a>
-            <a class="btn btn-ghost btn-lg" href="/download/#source">Build from source</a>
+            <a class="btn btn-primary btn-lg" data-download href="/downloads/Vortexflow-2.1.0.dmg"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download for Mac</a>
+            <a class="film-link" href="#film"><svg viewBox="0 0 20 20" width="21" height="21" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 6.4v7.2l6-3.6z" fill="currentColor"/></svg>Watch 22s</a>
           </div>
-          <p class="availability"><span class="coming-soon">Free · MIT</span> Open source · <span data-release-tag>v1.0.1</span> · Disk image needs <a href="/download/#gatekeeper">Open Anyway</a>, once<span data-download-version hidden></span></p>
-          <div class="hero-facts"><span>Mouse or keyboard</span><span>macOS 15+</span><span>Apple silicon &amp; Intel</span><span>No account, no telemetry</span></div>
+          <p class="hero-facts">Free &amp; open source <span>·</span> macOS 15+ <span>·</span> <a href="/download/#gatekeeper">First launch help</a></p>
         </div>
-        <div class="hero-demo-column">
-          <span id="spiral" class="legacy-anchor"></span><span id="live-spiral" class="legacy-anchor"></span>
-          <figure id="product-demo" class="spiral-showcase" aria-label="Interactive VortexFlow spiral" tabindex="-1">
-            <div id="story-stage" class="spiral-stage" data-scene="windows">
-              <span class="demo-badge">Interactive product demo</span>
-              <div class="glass-appearance" role="group" aria-label="Demo appearance">
-                <button type="button" data-appearance-choice="light" aria-pressed="false">Light</button>
-                <button type="button" data-appearance-choice="dark" aria-pressed="true">Dark</button>
-              </div>
-              <vortex-spiral id="hero-spiral" glass appearance="dark" managed story searchable instant static nohint></vortex-spiral>
-              <div id="story-trigger" class="story-trigger" data-mode="mouse" aria-hidden="true" hidden>
-                <div class="trigger-mouse"><span class="mouse-body"><i class="mouse-wheel"></i><i class="trigger-ring"></i></span><span class="trigger-label"><strong>Middle click</strong>or any button you choose</span></div>
-                <div class="trigger-keys"><span class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>space</kbd></span><span class="trigger-label"><strong>Or a shortcut</strong>tap to browse · hold to switch</span></div>
-              </div>
-              <div id="story-pointer" class="ghost-pointer" aria-hidden="true"><img src="/img/ui/pointer.svg" width="30" height="30" alt=""><span></span></div>
-              <div id="story-receipt" class="story-receipt" role="status" hidden><img id="receipt-icon" src="/img/logos/chrome.png" width="26" height="26" alt=""><div><strong id="receipt-title"></strong><span>In this demo</span></div></div>
+        <figure id="product-demo" class="demo" aria-label="A working example of the VortexFlow spiral" tabindex="-1">
+          <span id="spiral" class="anchor"></span><span id="live-spiral" class="anchor"></span>
+          <div id="story-stage" class="stage" data-open="true">
+            <div class="orbit-art" aria-hidden="true"></div>
+            <noscript><img src="/img/app/spiral-dark.jpg" width="1600" height="1000" alt="Ten windows arranged in a spiral around the pointer."></noscript>
+            <div id="story-receipt" class="front-window" aria-hidden="true" hidden>
+              <div class="front-title"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><img id="receipt-icon" src="/img/icons/slack.png" width="20" height="20" alt=""><strong id="receipt-title"></strong></div>
+              <div class="front-body"><p id="receipt-text"></p><i></i><i></i><i></i><i></i></div>
             </div>
-            <figcaption class="story-caption">
-              <div><span id="story-phase" class="overline">01 / Your windows</span><strong id="story-caption">Everything open. One place to choose.</strong></div>
-              <div class="story-controls"><button id="story-play" type="button" aria-pressed="true">Pause</button><button id="story-replay" type="button">Replay</button><button id="story-search" type="button">Search</button></div>
-            </figcaption>
-            <div class="story-chapters" role="group" aria-label="Demo chapters">
-              <button type="button" data-chapter="windows" aria-pressed="true">Windows</button><button type="button" data-chapter="search" aria-pressed="false">Find a tab</button><button type="button" data-chapter="web" aria-pressed="false">Search &amp; ask</button><button type="button" data-chapter="pins" aria-pressed="false">Pinned favorites</button>
+            <vortex-spiral id="hero-spiral" glass searchable></vortex-spiral>
+            <div id="story-trigger" class="trigger" data-mode="mouse" aria-hidden="true" hidden>
+              <div class="trigger-mouse"><span class="mouse-body"><i class="mouse-wheel"></i></span><span>Press the wheel</span></div>
+              <div class="trigger-keys"><span class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>space</kbd></span><span>or a shortcut</span></div>
             </div>
-            <div class="demo-preferences"><p id="story-instruction" class="demo-instruction">Click the spiral, then pick a card, use arrow keys and Enter, or type to find it.</p><label class="motion-choice"><input id="story-reduced" type="checkbox"> Reduced motion</label></div>
+            <div id="story-pointer" class="ghost-pointer" aria-hidden="true"><img src="/img/ui/pointer.svg" width="30" height="30" alt=""><span></span></div>
+          </div>
+          <figcaption class="demo-bar">
+            <p><strong id="story-caption">Try the switcher</strong> <span id="story-instruction">Pick a card or try Search.</span></p>
+            <div class="demo-controls" role="group" aria-label="Example">
+              <button id="story-play" type="button" class="demo-play">Play</button>
+              <button type="button" data-chapter="windows" aria-pressed="true">Windows</button>
+              <button id="story-search" type="button" data-chapter="search" aria-pressed="false">Search</button>
+            </div>
+            <p id="story-status" class="sr-only" role="status"></p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="aurora" class="band aurora" aria-labelledby="aurora-h">
+      <div class="wrap">
+        <div class="aurora-copy">
+          <p class="kicker">Adaptive Aurora</p>
+          <h2 class="display" id="aurora-h">Color follows your pointer.</h2>
+          <p class="lead">Point or tap to switch from Finder blue to Notes gold. Each glow comes from the app icon.</p>
+          <div class="aurora-controls">
+            <div class="app-choices" role="group" aria-label="Preview an app’s glow">
+              <button type="button" data-aurora="0" aria-pressed="true"><img src="/img/icons/slack.png" alt="" width="30" height="30">Slack</button>
+              <button type="button" data-aurora="1" aria-pressed="false"><img src="/img/icons/finder.png" alt="" width="30" height="30">Finder</button>
+              <button type="button" data-aurora="2" aria-pressed="false"><img src="/img/icons/notes.png" alt="" width="30" height="30">Notes</button>
+              <button type="button" data-aurora="3" aria-pressed="false"><img src="/img/icons/music.png" alt="" width="30" height="30">Music</button>
+            </div>
+            <label for="glow-level">Glow intensity <output for="glow-level" id="glow-value">65%</output></label>
+            <input type="range" id="glow-level" min="0" max="100" step="1" value="65">
+            <p id="glow-access" hidden>Glow is off to respect your contrast or transparency settings.</p>
+            <p>On Mac, go to Settings → Appearance.</p>
+            <span class="sr-only" id="glow-status" role="status"></span>
+          </div>
+        </div>
+        <div class="aurora-stage">
+          <vortex-spiral id="aurora-spiral" glass></vortex-spiral>
+          <noscript><img src="/media/vortexflow-film-poster.jpg" alt="The selected Slack icon lights the center ring pink." width="1920" height="1080"></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="film" class="band film" aria-labelledby="film-h">
+      <div class="wrap">
+        <div class="film-info">
+          <p class="kicker">Product film &nbsp; / &nbsp; 00:22</p>
+          <h2 id="film-h">Watch the glow move.</h2>
+          <p>Follow the pointer from Slack to Finder to Notes. See the colors shift, then watch a few keystrokes bring up the release brief.</p>
+          <a class="more" href="#search">Try the search filters</a>
+        </div>
+        <div>
+        <video id="film-video" controls playsinline preload="none" width="1920" height="1080" poster="/media/vortexflow-film-poster.jpg">
+          <source src="/media/vortexflow-film.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English" src="/media/vortexflow-film.vtt">
+          <a href="/media/vortexflow-film.mp4">Download the film</a>
+        </video>
+        <p id="film-note" class="film-note" role="status" hidden>The film did not load. Try the Adaptive Aurora demo above.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="band why" aria-labelledby="why-h">
+      <div class="wrap why-grid">
+        <div class="why-copy">
+          <h2 id="why-h" class="display">Which Chrome window?</h2>
+          <p class="lead">Command-Tab gives six Chrome windows one icon. VortexFlow shows a card for each window, with a title and a site icon to help you choose.</p>
+          <figure class="cmdtab">
+            <div class="cmdtab-bar" role="img" aria-label="Command-Tab with Google Chrome selected, shown as a single icon">
+              <span class="on"><img src="/img/icons/chrome.png" width="60" height="60" alt=""></span><span><img src="/img/icons/slack.png" width="60" height="60" alt=""></span><span><img src="/img/icons/notes.png" width="60" height="60" alt=""></span><span><img src="/img/icons/finder.png" width="60" height="60" alt=""></span><span><img src="/img/icons/music.png" width="60" height="60" alt=""></span>
+            </div>
+            <figcaption>Command-Tab: six windows, one icon.</figcaption>
+          </figure>
+          <p class="aside">Hold ⌘ in VortexFlow to see the number of each of the first nine cards. Press that number to switch.</p>
+        </div>
+        <figure class="why-shot">
+          <div class="shot"><img class="for-dark" src="/img/app/six-chromes-dark.jpg" width="1216" height="1120" loading="lazy" decoding="async" alt="Six Chrome windows in VortexFlow, each its own card marked with the site open in it: Notion, Figma, Snowflake, Linear, Claude and ChatGPT."><img class="for-light" src="/img/app/six-chromes-light.jpg" width="1216" height="1120" loading="lazy" decoding="async" alt="Six Chrome windows in VortexFlow, each its own card marked with the site open in it: Notion, Figma, Snowflake, Linear, Claude and ChatGPT."></div>
+          <figcaption>VortexFlow: six windows, six cards, each marked with the site open in it.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="search" class="band search" aria-labelledby="search-h">
+      <div class="wrap search-grid">
+        <div class="search-stage stage">
+          <vortex-spiral id="search-spiral" glass searchable></vortex-spiral>
+        </div>
+        <div class="search-copy">
+          <h2 id="search-h" class="display">Search on your terms.</h2>
+          <p class="lead">Type a few words in any order. Try a filter here, or choose Search from the VortexFlow menu to skip typing the prefix.</p>
+          <div class="tries filters" role="group" aria-label="Try a search filter">
+            <button type="button" data-try="win:chrome brief" aria-pressed="true"><code>win:chrome brief</code>Open windows</button>
+            <button type="button" data-try="tab:snowfl" aria-pressed="false"><code>tab:snowfl</code>Browser tabs</button>
+            <button type="button" data-try="app:linear" aria-pressed="false"><code>app:linear</code>Installed apps</button>
+            <button type="button" data-try="min:" aria-pressed="false"><code>min:</code>Minimized windows</button>
+          </div>
+          <p id="search-status" role="status">1 match</p>
+          <p class="aside">Tab search covers Chrome, Safari, Edge, Brave, Arc, Comet, Chromium and Terminal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="arrange" class="band card" aria-labelledby="card-h">
+      <span id="menu" class="anchor"></span>
+      <div class="wrap card-grid">
+        <div class="card-copy">
+          <h2 id="card-h" class="display">Arrange your workspace.</h2>
+          <p class="lead">Right-click a card to put it beside your current window or choose another action.</p>
+          <ul class="acts">
+            <li>Tile it to a half, two thirds or the whole screen</li>
+            <li>Make it full screen</li>
+            <li>Move it to another display</li>
+            <li>Search the tabs inside it</li>
+            <li>Play, pause or skip what it is playing</li>
+            <li>Minimise it or close it</li>
+          </ul>
+          <p class="aside">Badges on the card show which windows are playing sound, using the microphone, private or minimised.</p>
+        </div>
+        <div class="card-demo">
+          <div id="context-stage" class="context-stage stage" data-placement="rest">
+            <vortex-spiral id="context-spiral" glass></vortex-spiral>
+            <div id="context-menu" class="popover" role="group" aria-label="Actions for the selected example window">
+              <div class="popover-title"><img src="/img/icons/chrome.png" width="22" height="22" alt=""><strong>Release brief</strong><button type="button" data-window-action="close" aria-label="Close the example window"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></div>
+              <div class="popover-preview"><strong></strong><p></p><i></i><i></i></div>
+              <div class="popover-tiles">
+                <button type="button" data-window-action="left"><span class="tile tile-left"></span>Left half</button>
+                <button type="button" data-window-action="right"><span class="tile tile-right"></span>Right half</button>
+                <button type="button" data-window-action="fill"><span class="tile tile-fill"></span>Fill</button>
+                <button type="button" data-window-action="display"><span class="tile tile-display"></span>Next display</button>
+              </div>
+            </div>
+            <div id="context-result" class="placed" hidden><div><img src="/img/icons/chrome.png" width="20" height="20" alt=""><strong></strong></div><p></p><i></i><i></i></div>
+          </div>
+          <div class="demo-foot"><p id="context-caption" role="status">Pick a card, then try an action.</p><button id="context-reset" type="button">Start again</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="layouts" class="band layouts" aria-labelledby="layouts-h">
+      <div class="wrap">
+        <div class="layouts-head">
+          <h2 id="layouts-h" class="display">Choose your layout.</h2>
+          <div class="segments layout-tabs" role="tablist" aria-label="Layouts">
+            <button role="tab" type="button" id="layout-spiral" data-layout="spiral" aria-controls="layout-panel-spiral" aria-selected="true">Spiral</button>
+            <button role="tab" type="button" id="layout-circular" data-layout="circular" aria-controls="layout-panel-circular" aria-selected="false" tabindex="-1">Circular</button>
+            <button role="tab" type="button" id="layout-grid" data-layout="grid" aria-controls="layout-panel-grid" aria-selected="false" tabindex="-1">Grid</button>
+            <button role="tab" type="button" id="layout-strip" data-layout="strip" aria-controls="layout-panel-strip" aria-selected="false" tabindex="-1">Strip</button>
+            <button role="tab" type="button" id="layout-list" data-layout="list" aria-controls="layout-panel-list" aria-selected="false" tabindex="-1">List</button>
+          </div>
+        </div>
+        <div class="layout-panels">
+          <figure role="tabpanel" id="layout-panel-spiral" aria-labelledby="layout-spiral" tabindex="0">
+            <div class="shot"><img class="for-dark" src="/img/app/spiral-dark.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The spiral layout: ten windows curling out from the pointer, with Release brief selected."><img class="for-light" src="/img/app/spiral-light.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The spiral layout: ten windows curling out from the pointer, with Release brief selected."></div>
+            <figcaption>The one you start with. A single curve, the most recent window nearest the middle. Icons only, so it needs no Screen Recording permission.</figcaption>
+          </figure>
+          <figure role="tabpanel" id="layout-panel-circular" aria-labelledby="layout-circular" tabindex="0" hidden>
+            <div class="shot"><img class="for-dark" src="/img/app/circular-dark.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The circular layout: windows in even rings around the pointer."><img class="for-light" src="/img/app/circular-light.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The circular layout: windows in even rings around the pointer."></div>
+            <figcaption>Even rings around the pointer. Icons only, like the spiral.</figcaption>
+          </figure>
+          <figure role="tabpanel" id="layout-panel-grid" aria-labelledby="layout-grid" tabindex="0" hidden>
+            <div class="shot"><img class="for-dark" src="/img/app/grid-dark.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The grid layout: twelve windows as cards with previews of what is in them."><img class="for-light" src="/img/app/grid-light.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The grid layout: twelve windows as cards with previews of what is in them."></div>
+            <figcaption>Everything at once, as window previews or icons.</figcaption>
+          </figure>
+          <figure role="tabpanel" id="layout-panel-strip" aria-labelledby="layout-strip" tabindex="0" hidden>
+            <div class="shot"><img class="for-dark" src="/img/app/strip-dark.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The strip layout: a single row of window previews."><img class="for-light" src="/img/app/strip-light.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The strip layout: a single row of window previews."></div>
+            <figcaption>One row to move along, as window previews or icons.</figcaption>
+          </figure>
+          <figure role="tabpanel" id="layout-panel-list" aria-labelledby="layout-list" tabindex="0" hidden>
+            <div class="shot"><img class="for-dark" src="/img/app/list-dark.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The list layout: window names in a column beside a large preview of the selected window."><img class="for-light" src="/img/app/list-light.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The list layout: window names in a column beside a large preview of the selected window."></div>
+            <figcaption>Names down the side, and a large view of the one you are on.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section id="features" class="visual-section" aria-labelledby="features-h">
-      <span id="workflows" class="legacy-anchor"></span><span id="search" class="legacy-anchor"></span><span id="gesture" class="legacy-anchor"></span>
-      <div class="wrap">
-        <header class="section-heading"><p class="overline">Pins and window actions</p><h2 id="features-h">Pin favorites.<br> Move windows from the overlay.</h2></header>
-        <div class="visual-pair">
-          <article class="visual-card">
-            <header><h3>Pins sit in the spiral.</h3><p>Links, apps, and keyboard shortcuts. Drag to reorder.</p></header>
-            <div class="pin-demo-stage"><vortex-spiral id="pin-spiral" glass appearance="dark" managed story instant static nohint></vortex-spiral></div>
-            <div class="visual-foot"><p id="pin-caption" role="status">Hover a pin to peek. Click to open.</p><button id="pin-reset" type="button">Reset pins</button></div>
-          </article>
-          <article id="arrange" class="visual-card">
-            <span id="menu" class="legacy-anchor"></span>
-            <header><h3>Preview, resize, and move.</h3><p>Preview it. Resize it. Move it to the screen you are using.</p></header>
-            <div id="context-stage" class="context-demo-stage" data-placement="rest">
-              <vortex-spiral id="context-spiral" glass appearance="dark" managed story instant static nohint></vortex-spiral>
-              <div id="context-menu" class="context-popover" role="group" aria-label="Example window actions">
-                <div class="context-title"><img src="/img/logos/chrome.png" width="21" height="21" alt=""><strong>Google Chrome</strong><button type="button" data-window-action="close" aria-label="Close example window">×</button></div>
-                <div class="context-preview" role="img" aria-label="Fictional Launch notes window preview"><span>Q3 LAUNCH</span><strong>Launch notes</strong><p>Ship Friday.<br> Checklist is on page 2.</p><small>Draft complete · Ready for review</small></div>
-                <div class="context-meta"><strong>Launch notes</strong><span>Another Space · Chrome</span></div>
-                <p class="context-label">Move &amp; resize</p>
-                <div class="context-actions"><button type="button" data-window-action="left">Left half</button><button type="button" data-window-action="right">Right half</button><button type="button" data-window-action="fill">Fill</button><button type="button" data-window-action="display">Move to display</button></div>
-              </div>
-              <article id="context-result" class="context-result" hidden><div><img src="/img/logos/chrome.png" width="20" height="20" alt=""> Launch notes</div><h4>Left half.</h4><p>The window is on the display you picked.</p></article>
+    <section id="new" class="band new" aria-labelledby="new-h">
+      <div class="wrap new-grid">
+        <div class="new-head"><h2 id="new-h" class="display">New in 2.1</h2><p class="lead">Choose a window by its glow or find it by the words you remember.</p><a class="more" href="#aurora">Try Adaptive Aurora</a></div>
+        <ol class="news">
+          <li><span class="news-mark"><code>brief chrome</code></span><h3>Flexible matching</h3><p>Combine a title with an app name in either order. Exact phrases come first.</p></li>
+          <li><span class="news-mark"><code>min:</code></span><h3>Four filters</h3><p>Limit a search to windows, tabs, apps or just the windows you minimized. The number beside your query counts local matches.</p></li>
+          <li class="news-wide"><h3>Control web results</h3><p>Turn off web and AI options in Settings → Search. This also disables Shift-Return for the first Google result.</p>
+            <div class="shot">
+              <img class="for-dark" src="/img/app/settings-search-dark.jpg" width="1376" height="992" loading="lazy" alt="Search settings with filter examples and the Web and AI results switch.">
+              <img class="for-light" src="/img/app/settings-search-light.jpg" width="1376" height="992" loading="lazy" alt="Search settings with filter examples and the Web and AI results switch.">
             </div>
-            <div class="visual-foot"><p id="context-caption" role="status">Try a window action in this example.</p><button id="context-reset" type="button">Reset window</button></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features" class="band yours" aria-labelledby="yours-h">
+      <span id="workflows" class="anchor"></span><span id="gesture" class="anchor"></span>
+      <div class="wrap">
+        <h2 id="yours-h" class="display">Make it yours.</h2>
+        <div class="yours-grid">
+          <article class="yours-pins">
+            <div class="pin-stage stage"><vortex-spiral id="pin-spiral" glass></vortex-spiral></div>
+            <div class="yours-text"><h3>Pin what you always need</h3><p>Up to eight links, apps or keyboard shortcuts sit inside the spiral, open or not.</p><div class="demo-foot"><p id="pin-caption" role="status">Point at a pin, or click it.</p><button id="pin-reset" type="button">Start again</button></div></div>
           </article>
+          <article><div class="mini mini-hide" aria-hidden="true"><img src="/img/icons/slack.png" width="52" height="52" alt="" loading="lazy"><img class="gone" src="/img/icons/finder.png" width="52" height="52" alt="" loading="lazy"><img src="/img/icons/notes.png" width="52" height="52" alt="" loading="lazy"><img class="gone" src="/img/icons/music.png" width="52" height="52" alt="" loading="lazy"></div><h3>Leave apps out</h3><p>Hide the ones you never switch to.</p></article>
+          <article><div class="mini mini-button" aria-hidden="true"><span class="mouse-body"><i class="mouse-wheel"></i></span><b></b><img src="/img/icons/chrome.png" width="52" height="52" alt="" loading="lazy"></div><h3>Give the middle button back</h3><p>Browsers and design tools can keep it while they are in front.</p></article>
+          <article><div class="mini mini-pause" aria-hidden="true"><span><svg viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg>Paused</span></div><h3>Pause for a while</h3><p>Switch it off from the menu bar when a game or a call wants the mouse.</p></article>
+          <article class="yours-look"><div class="mini"><div class="segments" role="group" aria-label="Demo appearance"><button type="button" data-appearance-choice="light" aria-pressed="false">Light</button><button type="button" data-appearance-choice="dark" aria-pressed="true">Dark</button></div></div><h3>Light, dark, three sizes</h3><p>The switcher can be dark on a light Mac, or the other way round. This control changes the examples on this page.</p></article>
         </div>
-        <div class="quiet-facts"><span>Per-window recency</span><span>Tap to browse · hold to switch</span><span>Across Spaces &amp; displays</span><span>Site, audio &amp; private-window cues</span></div>
+        <p class="aside yours-more">It can open at login, and it lives in the menu bar, not the Dock.</p>
       </div>
     </section>
 
-    <section class="layouts-section">
+    <section id="privacy" class="band privacy" aria-labelledby="privacy-h">
       <div class="wrap">
-        <details id="layouts" class="layout-drawer">
-          <summary><span><strong>Five layouts. Spiral is the default.</strong><small>Spiral · Circular · Strip · Grid · List</small></span><span class="disclosure-copy">Explore layouts</span></summary>
-          <div class="layout-grid">
-            <div class="layout-copy">
-              <h2>Pick a layout.</h2>
-              <div class="layout-tabs" role="tablist" aria-label="Choose an example layout">
-                <button role="tab" type="button" id="layout-spiral" aria-selected="true" aria-controls="layout-preview" data-layout="spiral">Spiral</button><button role="tab" type="button" id="layout-circular" aria-selected="false" aria-controls="layout-preview" tabindex="-1" data-layout="circular">Circular</button><button role="tab" type="button" id="layout-strip" aria-selected="false" aria-controls="layout-preview" tabindex="-1" data-layout="strip">Strip</button><button role="tab" type="button" id="layout-grid" aria-selected="false" aria-controls="layout-preview" tabindex="-1" data-layout="grid">Grid</button><button role="tab" type="button" id="layout-list" aria-selected="false" aria-controls="layout-preview" tabindex="-1" data-layout="list">List</button>
-              </div>
-              <p id="layout-description" class="layout-description" role="status">Spiral. Icons around your pointer.</p>
-              <label class="preview-toggle"><input id="layout-thumbnails" type="checkbox" disabled> Show window previews <span id="preview-availability">Available in Strip, Grid &amp; List</span></label>
-            </div>
-            <div id="layout-preview" class="layout-preview" role="tabpanel" aria-labelledby="layout-spiral"><div class="layout-preview-bar"><span>Layout preview</span><span>Example windows</span></div><vortex-spiral id="layout-ring" glass appearance="dark" managed instant static nohint></vortex-spiral><div id="layout-cards" class="layout-cards" hidden></div><p id="layout-selection" class="layout-selection">Release brief · Chrome</p><div id="layout-pins" class="layout-pin-legend"></div></div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section id="open-source" class="pricing-section" aria-labelledby="pricing-h">
-      <span id="pricing" class="legacy-anchor"></span><span id="download" class="legacy-anchor"></span>
-      <div class="wrap">
-        <header class="pricing-heading"><p class="overline">Native Swift. Public source.</p><h2 id="pricing-h">Free and open source.</h2><p>MIT-licensed, native Swift, Sparkle for updates, source public. Download the disk image or build it on your Mac. It is the same code either way.</p></header>
-        <div class="offer-grid">
-          <article class="offer download-offer"><span class="offer-label">DISK IMAGE</span><div class="offer-price">Free</div><p>Drag to Applications. macOS will block it once. Click Open Anyway. Then it stays open.</p><a class="btn btn-primary btn-lg offer-cta" href="/downloads/Vortexflow-1.0.1.dmg" data-download rel="noopener">Download for macOS</a><a href="/download/#gatekeeper">The one click, step by step</a><span class="offer-meta">macOS 15 or later · Apple silicon &amp; Intel · about 5 MB</span></article>
-          <article class="offer source-offer"><span class="offer-label">SOURCE</span><div class="offer-price">MIT</div><p>Compile it yourself. macOS never shows that sheet. One command, signed on your machine.</p><a class="btn btn-primary btn-lg offer-cta" href="/download/#source">Build from source</a><a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">View on GitHub<span class="btn-count" data-stars></span></a><span class="offer-meta">Xcode command-line tools · Scripts/build-app.sh --install</span></article>
+        <h2 id="privacy-h" class="display">Privacy and permissions.</h2>
+        <div class="facts">
+          <section><h3>Kept on your Mac</h3><ul><li>Your settings</li><li>Your pins</li><li>The order you last used windows in, as app identifiers and times. Never titles.</li></ul></section>
+          <section><h3>Sent over the network</h3><ul><li>A request to a site for its own icon: for browser windows and tabs, for pinned links, and for ChatGPT, Claude and Grok when a search offers them. Never for private windows.</li><li>A check for updates at vortexflow.io.</li><li>Your search, to Google, only when you choose Open first result. The other web choices open in your browser.</li></ul><p>No account. No telemetry.</p></section>
+          <section><h3>Asked for, one at a time</h3><dl><div><dt>Input Monitoring</dt><dd>to notice your mouse button</dd></div><div><dt>Accessibility</dt><dd>to list windows and bring one forward</dd></div><div><dt>Screen Recording</dt><dd>to show window previews</dd></div><div><dt>Automation</dt><dd>to read the tabs of a browser you use</dd></div></dl><p>Say no to any of them. The rest still works.</p></section>
         </div>
-        <ul class="oss-stats" aria-label="Project facts">
-          <li><strong>1</strong><span>third-party library: Sparkle, for updates</span></li>
-          <li><strong>780<small>+</small></strong><span>automated tests</span></li>
-          <li><strong>0<small> bytes</small></strong><span>of telemetry</span></li>
-          <li><strong>2</strong><span>kinds of background request: a site's icon, never for a private window, and the first-party appcast</span></li>
-        </ul>
-        <p class="offer-note">The disk image is expected to be blocked once. Open Anyway, then it stays open. Build from source if you would rather skip that sheet.</p>
+        <p class="facts-links"><a class="more" href="/privacy/">Privacy policy</a> <a class="more" href="/permissions/">Permissions in detail</a> <a class="more" href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Read the source</a></p>
       </div>
     </section>
 
-    <!-- Draft quotes in the voice of the case-study desks. Not permissioned reviews. -->
-    <section id="reviews" class="reviews-section" aria-labelledby="reviews-h">
-      <div class="wrap">
-        <header class="section-heading reviews-heading"><p class="overline">From the case studies</p><h2 id="reviews-h">What those desks sound like<br> after a week.</h2></header>
-        <ul class="reviews">
-          <li class="review">
-            <blockquote><p>Mapped it to the thumb button on a Tuesday. By Thursday I had stopped using Cmd-Tab and had not noticed. The previous window already being selected is the whole trick.</p></blockquote>
-            <footer><span class="review-avatar" aria-hidden="true">DR</span><div><strong>Daniel R.</strong><span>Backend engineer</span></div></footer>
-          </li>
-          <li class="review">
-            <blockquote><p>Four Figma windows used to be one icon. Now the hub tells me which one is under the pointer, and I never put the pen down to find out.</p></blockquote>
-            <footer><span class="review-avatar" aria-hidden="true">MK</span><div><strong>Marta K.</strong><span>Product designer</span></div></footer>
-          </li>
-          <li class="review">
-            <blockquote><p>Typing a customer's name and landing on their ticket, on another Space, in a window I forgot I had. Search found it.</p></blockquote>
-            <footer><span class="review-avatar" aria-hidden="true">LO</span><div><strong>Luis O.</strong><span>Support lead</span></div></footer>
-          </li>
-          <li class="review">
-            <blockquote><p>I read the one file that touches the network before I granted it anything. Ephemeral session, origin root only, same-origin redirects. Then I granted Accessibility.</p></blockquote>
-            <footer><span class="review-avatar" aria-hidden="true">ST</span><div><strong>Sam T.</strong><span>Security engineer</span></div></footer>
-          </li>
-          <li class="review">
-            <blockquote><p>Hold to go back, tap to look around. The overlay is on the button under my thumb, and the paper can be on another desktop.</p></blockquote>
-            <footer><span class="review-avatar" aria-hidden="true">AP</span><div><strong>Anika P.</strong><span>PhD candidate</span></div></footer>
-          </li>
-        </ul>
-        <p class="reviews-more">Drafts in the voice of the <a href="/case-studies/">case studies</a>, not permissioned reviews. <a href="/case-studies/">Read the five desks →</a></p>
+    <section id="reviews" class="band desks" aria-labelledby="desks-h">
+      <div class="wrap desks-in">
+        <h2 id="desks-h">Five example setups.</h2>
+        <p>On call, in a design review, on a support queue, in a thesis and one-handed. They are examples, not customers.</p>
+        <a class="more" href="/case-studies/">Read the case studies</a>
       </div>
     </section>
 
-    <section id="privacy" class="privacy-section">
-      <div class="wrap privacy-grid">
-        <div><p class="overline">No account. No telemetry.</p><h2>Titles and previews stay<br> on the Mac.</h2><p>Window titles and previews stay local. No account, no analytics, no telemetry. Because the code is open, that is a fact you can check rather than a policy you have to trust.</p><a class="text-link" href="/privacy/">Privacy policy ↗</a><br><a class="text-link" href="https://github.com/maheshauti96/VortexFlow/blob/main/Sources/VortexflowCore/Core/BrowserFaviconService.swift" rel="noopener">The one network request, in source ↗</a></div>
-        <div id="faq" class="compact-faq">
-          <details><summary>How do mouse and keyboard activation work?</summary><p>Tap to leave the switcher open, or hold and release to switch. Choose a mouse button or keyboard shortcut in Settings. The previous window is preselected, using per-window recency.</p></details>
-          <details><summary>What can I pin?</summary><p>Links, apps, and keyboard shortcuts can be pinned into the spiral and reordered by dragging. Separately, you can choose running apps to always show first; their windows retain recency ordering.</p></details>
-          <details><summary>Which windows and tabs can I find?</summary><p>Search by title, app, site, or URL path. Supported tab providers include Chrome, Safari, Edge, Brave, Arc, Comet, Chromium, and Apple Terminal. If windows and tabs do not match, installed applications can appear. Web and assistant actions open their provider sites.</p></details>
-          <details><summary>What permissions do I need?</summary><p>Grant only the permissions for the features you want. Icon View needs no Screen Recording. Strip, Grid, and List can show window previews; Spiral and Circular use icons. <a href="/permissions/">Permission guide.</a></p></details>
-          <details><summary>What about private windows and screen sharing?</summary><p>Private windows use the browser's icon; their site icon is not fetched. You can opt the overlay out of screenshots, but behavior depends on macOS and the recording app. Check your setup before sharing.</p></details>
-          <details><summary>Is it really free?</summary><p>Yes. VortexFlow is open source under the <a href="/license/">MIT license</a>. There is no paid tier, no trial, no license key, and no account. Download the build or compile it yourself. Either way it is the same code.</p></details>
-          <details><summary>Why does macOS say the developer can't be verified?</summary><p>That sheet is expected. VortexFlow is open source. Apple has not notarized the download, so macOS asks you to confirm once. System Settings → Privacy &amp; Security → Open Anyway. Or <a href="/download/#source">build from source</a> and the sheet never appears. <a href="/download/#gatekeeper">The one click.</a></p></details>
-          <details><summary>Where should I download it from?</summary><p>The disk image on <a href="/download/">this site</a>, or build it from the <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">public source</a>. VortexFlow asks for Accessibility, Input Monitoring, and Screen Recording, exactly the permissions a tampered copy would need. The download page lists the SHA-256 of the image.</p></details>
-          <details><summary>How can I help?</summary><p>Use it on a real desk and report what breaks, especially mice and browsers we have not seen. Pull requests are welcome; the codebase is plain Swift with a large test suite. <a href="#contribute">Where to start.</a></p></details>
+    <section id="faq" class="band faq" aria-labelledby="faq-h">
+      <div class="wrap faq-grid">
+        <h2 id="faq-h" class="display">Questions</h2>
+        <div class="faq-list">
+          <details><summary>How do I open it?</summary><p>Press the mouse wheel. macOS asks you to allow Input Monitoring first, so VortexFlow can notice the press. For another button, open Settings, choose Detect Button and press the one you want. A keyboard shortcut does the same job. Hold and let go to switch, or tap to keep it open and look around.</p></details>
+          <details><summary>Can I still middle-click links?</summary><p>VortexFlow takes the button you give it, so a wheel click no longer reaches the app underneath. You can let chosen apps keep it, such as your browser or a design tool, or use a side button instead.</p></details>
+          <details><summary>Which browsers can it search?</summary><p>It searches tabs in Chrome, Safari, Edge, Brave, Arc, Comet and Chromium, and tabs in Terminal. Windows from any other browser still appear as cards, but their tabs are not searched yet.</p></details>
+          <details><summary>Does it need Screen Recording?</summary><p>Not for the default layout. Spiral and Circular show icons. Grid, Strip, List and the picture in a card's right-click menu can show what is in a window, and macOS calls that Screen Recording. If you say no, they show icons.</p></details>
+          <details><summary>What about private windows?</summary><p>They get a badge, and their site icons are never fetched. There is also a setting that keeps the switcher out of screenshots.</p></details>
+          <details><summary>Why does macOS say it cannot verify the developer?</summary><p>The download is signed but not notarized. Notarizing needs a paid Apple developer account, and the developer has not done it. You approve the app once in System Settings, or build it yourself and never see the question.</p></details>
+          <details><summary>Is it really free?</summary><p>Yes. It is open source under the MIT license. There is no paid version, no trial and no account.</p></details>
+          <details><summary>What is missing?</summary><p>You cannot install it with Homebrew, VoiceOver support is incomplete, and tab search does not cover Firefox, Vivaldi, Opera or Zen.</p></details>
         </div>
       </div>
     </section>
 
-    <section id="contribute" class="contribute-section" aria-labelledby="contribute-h">
-      <span id="waitlist" class="legacy-anchor"></span>
-      <div class="wrap contribute-grid">
-        <div>
-          <p class="overline">Built in the open.</p>
-          <h2 id="contribute-h">Clone it.<br> Change it.</h2>
-          <p>A window switcher sees every window on your Mac. You should be able to read the code that does that, and change it. Every claim on this page is a function you can open. Start with <code>SwitcherController.swift</code>.</p>
-          <p>Created by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>. <a href="https://maheshauti.com/" rel="noopener">Explore my other work ↗</a></p>
-          <span class="contribute-meta">Plain Swift and AppKit · 780+ tests · Issues and pull requests welcome</span>
-          <div class="contribute-links"><a class="btn btn-ghost" href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Open an issue</a><a class="btn btn-ghost" href="https://github.com/maheshauti96/VortexFlow/releases" rel="noopener">Release notes</a></div>
-          <div data-contributors-wrap hidden>
-            <p class="contrib-label">People who made it</p>
-            <ul class="contributors" data-contributors aria-label="Contributors"></ul>
-          </div>
-        </div>
-        <div class="contribute-card">
-          <pre class="code"><span class="cm"># macOS 15+, Xcode command-line tools</span>
-git clone https://github.com/maheshauti96/VortexFlow.git
-cd VortexFlow
-Scripts/build-app.sh --install
-
-<span class="cm"># run the tests</span>
-swift test</pre>
-          <h3>Help wanted</h3>
-          <ul class="wants">
-            <li>Tab search for Firefox, Vivaldi, Opera, and Zen. Chrome, Safari, Edge, Brave, Arc, Comet, and Chromium are covered.</li>
-            <li>A Homebrew cask, so <code>brew install --cask vortexflow</code> works.</li>
-            <li>Mice we have never seen: if Detect Button misses one of yours, that is a bug report we want.</li>
-          </ul>
+    <section id="download" class="band get" aria-labelledby="download-h">
+      <span id="pricing" class="anchor"></span><span id="open-source" class="anchor"></span><span id="waitlist" class="anchor"></span><span id="contribute" class="anchor"></span>
+      <div class="get-light" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap get-in">
+        <img src="/img/app-icon.png" width="112" height="112" alt="" loading="lazy">
+        <h2 id="download-h" class="display">Free and open source.</h2>
+        <p><a class="btn btn-primary btn-lg" data-download href="/downloads/Vortexflow-2.1.0.dmg">Download for Mac</a></p>
+        <p class="hero-facts">Version <span data-release="version">2.1.0</span>, <span data-release="size">7.1 MB</span>. <span data-release="minimum">macOS 15 or later</span>, <span data-release="arch">Apple silicon and Intel</span>.</p>
+        <div class="get-steps">
+          <h3>The first time you open it</h3>
+          <p>macOS will say it cannot verify the developer. The app is signed but not notarized, so you approve it yourself, once.</p>
+          <ol class="steps">
+            <li><strong>Drag VortexFlow to Applications</strong> and open it. Close the warning.</li>
+            <li><strong>Open System Settings, Privacy &amp; Security</strong> and scroll down to Security.</li>
+            <li><strong>Choose Open Anyway</strong> next to VortexFlow. It opens normally from then on.</li>
+          </ol>
+          <p><a class="more" href="/download/">Every step, and the checksum</a> <a class="more" href="/download/#source">Build it yourself instead</a></p>
         </div>
       </div>
     </section>
   </main>
-  <footer class="flow-footer"><div class="wrap"><a class="mark" href="/"><img src="/img/mark.svg?v=3" width="24" height="24" alt=""><span>VortexFlow</span></a><p>A spiral of windows at the cursor. MIT-licensed.</p><nav aria-label="Footer"><a href="/download/">Download</a><a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a><a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Issues</a><a href="https://github.com/maheshauti96/VortexFlow/releases" rel="noopener">Releases</a><a href="/blog/">Blog</a><a href="/case-studies/">Case studies</a><a href="/compare/">Compare</a><a href="/privacy/">Privacy</a><a href="/permissions/">Permissions</a><a href="/license/">License</a><a href="/terms/">Terms</a><a href="https://maheshauti.com/" rel="noopener">Built by Mahesh Auti</a></nav><span>© 2026 VortexFlow contributors · MIT License</span></div></footer>
+  <!-- site:footer -->
+  <footer class="footer">
+    <div class="footer-in">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt="" loading="lazy"><span>VortexFlow</span></a>
+        <p>A window switcher for the Mac. Free, open source, MIT license.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-0">
+        <h2 id="footer-0">Product</h2>
+        <a href="/download/">Download</a>
+        <a href="/#new">What's new</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/compare/">Compare</a>
+        <a href="/permissions/">Permissions</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-1">
+        <h2 id="footer-1">Read</h2>
+        <a href="/blog/">Blog</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/download/#release-2-1">Release notes</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-2">
+        <h2 id="footer-2">Project</h2>
+        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Report a problem</a>
+        <a href="/download/#source">Build it yourself</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-3">
+        <h2 id="footer-3">Small print</h2>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/license/">License</a>
+      </nav>
+    </div>
+    <div class="footer-end">
+      <p>&copy; 2026 VortexFlow contributors. Built by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>.</p>
+      <p>Other app names and icons belong to their owners and are shown as examples.</p>
+    </div>
+  </footer>
+  <!-- /site:footer -->
 </body>
 </html>

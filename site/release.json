@@ -1,0 +1,12 @@
+{
+  "version": "2.1.0",
+  "date": "2026-12-26",
+  "dmg": "/downloads/Vortexflow-2.1.0.dmg",
+  "bytes": 7104122,
+  "sha256": "a7785f95d82fb065da2ef8d675f6877856e68c2f4fbc12e47c5ab1587ff4767c",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "minimumSystem": "15"
+}

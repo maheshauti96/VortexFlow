@@ -43,8 +43,8 @@
     return Boolean(connected && visible && !hidden && !reduced && !paused);
   }
 
-  // Existing example colors supply identity. Dark glass keeps that hue with a
-  // low body luminance; neither appearance recolors monochrome app icons.
+  // Each example names one pale colour taken from its icon. Everything else about the card is that
+  // hue at a fixed depth, so a row of cards reads as one material. Icons are never recoloured.
   function palette(hex = '#eeeeee') {
     const valid = /^#[\da-f]{6}$/i.test(hex) ? hex : '#eeeeee';
     const rgb = [1, 3, 5].map((offset) => parseInt(valid.slice(offset, offset + 2), 16) / 255);
@@ -57,15 +57,33 @@
       hue = (hue * 60 + 360) % 360;
     }
     const neutral = delta < .035;
+    const tone = (saturation, lightness) => `hsl(${hue.toFixed(1)} ${saturation}% ${lightness}%)`;
+    // Both selected fills are held where the card's own ink still reads at 4.5:1 for every hue.
     return {
       light: valid,
-      dark: neutral ? '#16191a' : `hsl(${hue.toFixed(1)} 34% 12%)`,
-      selectedDark: neutral ? '#1d4447' : `hsl(${hue.toFixed(1)} 48% 22%)`,
-      rim: neutral ? '#e6edee' : `hsl(${hue.toFixed(1)} 52% 78%)`,
-      glow: neutral ? '#c2f4e8' : `hsl(${hue.toFixed(1)} 65% 78%)`
+      selectedLight: neutral ? '#d5dcdf' : tone(52, 82),
+      dark: neutral ? '#1c2023' : tone(14, 16),
+      selectedDark: neutral ? '#4a5155' : tone(24, 34),
+      rim: neutral ? '#dfe5e8' : tone(46, 80),
+      glow: neutral ? '#d9f1f2' : tone(62, 82)
     };
   }
 
+  // IconTint.palette from the app, sampled once from the site's bundled icons.
+  // Use the app icon even when a browser window also has a site badge.
+  const hues = new Map(Object.entries({
+    chrome: [45, 4, 137, 214], claude: [15], cursor: [53], figma: [197, 18, 148, 259],
+    finder: [198], mail: [215], messages: [130], music: [352], notes: [48],
+    safari: [204], slack: [341, 42, 194, 155], snowflake: [195], terminal: [212]
+  }));
+  function aurora(src) {
+    const name = src?.split('/').pop().split('.')[0];
+    const palette = hues.get(name);
+    if (!palette) return { colors: ['#c2d4eb'], ring: '#dbe8fa', strength: .68 };
+    return { colors: palette.map(h => `hsl(${h} 88% 54%)`),
+      ring: `hsl(${palette[0]} 100% 78%)`, strength: 1 };
+  }
+
   return Object.freeze({ frameInterval, pulsePeriod, sheenPeriod, resting,
-    sample, radialScale, contour, shouldAnimate, palette });
+    sample, radialScale, contour, shouldAnimate, palette, aurora });
 });

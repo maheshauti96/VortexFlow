@@ -3,134 +3,193 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download VortexFlow, the macOS window switcher</title>
-  <meta name="description" content="Download the VortexFlow window switcher for macOS 15 or later, or build it from source in one command. Free and open source under MIT. No account, no telemetry.">
+  <title>Download VortexFlow for Mac</title>
+  <meta name="description" content="Download VortexFlow, a free, open source window switcher for macOS 15 or later. How to install it, how to open it the first time, and the checksum.">
   <link rel="canonical" href="https://vortexflow.io/download/">
+  <!-- site:head -->
   <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
-  <meta name="theme-color" content="#f6f4f1">
-  <meta property="og:site_name" content="VortexFlow">
-  <meta property="og:title" content="Download VortexFlow, the macOS window switcher">
-  <meta property="og:description" content="The latest disk image for macOS 15 or later, or build it from source in one command. MIT-licensed. No account, no telemetry.">
-  <meta property="og:url" content="https://vortexflow.io/download/">
-  <meta property="og:type" content="website">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:title" content="Download VortexFlow, the macOS window switcher">
-  <meta name="twitter:description" content="The latest disk image for macOS 15 or later, or build it from source in one command. MIT-licensed. No account, no telemetry.">
-  <meta property="og:image" content="https://vortexflow.io/img/og-image.png?v=4">
-  <meta property="og:image:alt" content="Find the right window. Don't leave the pointer.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://vortexflow.io/img/og-image.png?v=4">
+  <meta name="theme-color" content="#f6f8fc">
   <meta name="color-scheme" content="light dark">
   <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="/css/site.css?v=10202e96">
+  <script src="/js/site.js?v=a57eeaa7" defer></script>
+  <!-- /site:head -->
+  <meta property="og:site_name" content="VortexFlow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Download VortexFlow for Mac">
+  <meta property="og:description" content="Download VortexFlow, a free, open source window switcher for macOS 15 or later. How to install it, how to open it the first time, and the checksum.">
+  <meta property="og:url" content="https://vortexflow.io/download/">
+  <meta property="og:image" content="https://vortexflow.io/img/app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The VortexFlow spiral: ten open windows arranged around the pointer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Download VortexFlow for Mac">
+  <meta name="twitter:description" content="Download VortexFlow, a free, open source window switcher for macOS 15 or later. How to install it, how to open it the first time, and the checksum.">
+  <meta name="twitter:image" content="https://vortexflow.io/img/app/share.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "Install VortexFlow on macOS",
-    "description": "Download the disk image and click Open Anyway once, or build VortexFlow from source on your Mac.",
-    "totalTime": "PT3M",
-    "tool": { "@type": "HowToTool", "name": "macOS 15 or later" },
+    "name": "Install VortexFlow on a Mac",
+    "description": "Download the disk image, drag the app to Applications, and approve it the first time you open it.",
+    "tool": {
+      "@type": "HowToTool",
+      "name": "A Mac with macOS 15 or later"
+    },
     "step": [
-      {"@type": "HowToStep", "name": "Download", "text": "Download the latest VortexFlow disk image from vortexflow.io."},
-      {"@type": "HowToStep", "name": "Install", "text": "Open the disk image and drag VortexFlow to your Applications folder."},
-      {"@type": "HowToStep", "name": "Open Anyway", "text": "Open the app. macOS will refuse the first time. In System Settings, Privacy and Security, click Open Anyway next to VortexFlow."},
-      {"@type": "HowToStep", "name": "Grant permissions", "text": "Grant only the permissions for the features you want. Each one is optional. The app runs with any subset."},
-      {"@type": "HowToStep", "name": "Open the spiral", "text": "Press middle-click, or the keyboard shortcut. The spiral appears around the pointer."}
+      {
+        "@type": "HowToStep",
+        "name": "Drag it to Applications",
+        "text": "Open the disk image, then drag VortexFlow to Applications."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Open it and close the message",
+        "text": "macOS says it cannot verify the developer. Close the message without moving the app to the Bin."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Choose Open Anyway",
+        "text": "Open System Settings, then Privacy and Security, scroll down to Security, and choose Open Anyway next to VortexFlow."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Choose what it may do",
+        "text": "Allow only the permissions you want. All are optional."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Press the wheel",
+        "text": "Your open windows appear around the pointer. Point at one and let go."
+      }
     ]
   }
   </script>
 </head>
 <body>
+  <!-- site:header -->
   <a class="skip" href="#main">Skip to content</a>
-  <header class="nav">
-    <a class="brand" href="/" aria-label="VortexFlow home">
-      <img src="/img/mark.svg?v=3" width="24" height="24" alt=""><span>VortexFlow</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="/blog/">Blog</a>
-      <a href="/case-studies/">Case studies</a>
-      <a href="/compare/">Compare</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt=""><span>VortexFlow</span></a>
+      <div class="nav-links">
+        <a href="/#search">Search</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/#new">What's new</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="nav-icon nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener" aria-label="VortexFlow on GitHub" title="VortexFlow on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="nav-icon theme-toggle" type="button" data-theme-toggle aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/" aria-current="page">Download</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
-    <a class="btn btn-download" href="/downloads/Vortexflow-1.0.1.dmg" data-download rel="noopener">Download</a>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
+      <a href="/#search">Search</a>
+      <a href="/#layouts">Layouts</a>
+      <a href="/#new">What's new</a>
+      <a href="/compare/">Compare</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/download/" aria-current="page">Download</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    </nav>
   </header>
+  <!-- /site:header -->
   <main id="main" class="page">
-    <img class="app-icon" src="/img/app-icon.png" alt="" width="88" height="88" style="margin-left:0">
-    <p class="eyebrow">Download</p>
-    <h1>Download and install</h1>
-    <p class="lead">Free and open source under the MIT license. Two ways in. A disk image, or one command that builds it on your Mac. No account, no telemetry. macOS 15 or later, any mouse, any keyboard.</p>
+    <div class="download-intro">
+    <img src="/img/mark-80.png" width="80" height="80" alt="">
+    <h1>Get VortexFlow</h1>
+    <p class="lead">A window switcher for macOS 15 or later. Free, open source, no account.</p>
+    <p class="actions">
+      <a class="btn btn-primary btn-lg" href="/downloads/Vortexflow-2.1.0.dmg" data-download>Download for Mac</a>
+      <a class="more" href="#source">Or build it yourself</a>
+    </p>
+    <p class="micro">Version <span data-release="version">2.1.0</span>, <span data-release="size">7.1 MB</span>, <span data-release="arch">Apple silicon and Intel</span></p>
 
-    <div class="dl-row">
-      <a class="btn btn-primary btn-lg" href="/downloads/Vortexflow-1.0.1.dmg" data-download rel="noopener">
-        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 1.5v8.3M4.6 6.6L8 10l3.4-3.4M2.5 12.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Download for macOS
-      </a>
-      <a class="btn btn-ghost btn-lg" href="#source">Build from source</a>
+    <p class="install-alert">This build is signed but has not been notarized by Apple. <a href="#gatekeeper">Read the first launch steps</a> before opening it.</p>
     </div>
-    <ul class="chips" aria-label="Requirements">
-      <li><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M11.2 8.4c0-1.5 1.2-2.2 1.3-2.2-.7-1-1.8-1.2-2.2-1.2-.9-.1-1.8.5-2.3.5-.5 0-1.2-.5-2-.5-1 0-2 .6-2.5 1.5-1.1 1.9-.3 4.7.8 6.2.5.8 1.1 1.6 1.9 1.6.8 0 1.1-.5 2-.5.9 0 1.2.5 2 .5.8 0 1.4-.8 1.9-1.5.6-.9.8-1.7.8-1.8 0 0-1.7-.6-1.7-2.6zM9.7 4c.4-.5.7-1.2.6-1.9-.6 0-1.3.4-1.8.9-.4.4-.7 1.1-.6 1.8.7.1 1.4-.3 1.8-.8z"/></svg>macOS 15 or later</li>
-      <li>Universal · Apple silicon &amp; Intel</li>
-      <li>About 5 MB</li>
-      <li>Open Anyway, once</li>
-    </ul>
-    <p class="dl-meta"><span data-release-tag>v1.0.1</span> · <code>.dmg</code> from this site · SHA-256 <code>3e919c41189c3d7a12ab93f4fef1abd0291e9d54c7798ccf8c87a9e888cdfd87</code><span data-download-version hidden></span></p>
+    <h2 id="release-2-1">VortexFlow 2.1.0 · Build 6</h2>
+    <p><a href="/#aurora">Adaptive Aurora</a> lights each window with colors from its app icon. Move the pointer to change the glow. Adjust its intensity in Settings → Appearance.</p>
+    <p>You can also <a href="/#search">filter your search</a> by window, browser tab, installed app or minimized window.</p>
+    <p>Already using VortexFlow? This version is available by direct download. Quit VortexFlow, then use the download above to replace the copy in Applications. The in-app updater still offers version 1.0.1.</p>
 
-    <h2>Disk image</h2>
+    <h2>Set up your switcher</h2>
     <ol class="steps">
-      <li>Open the disk image and drag <strong>VortexFlow</strong> to your Applications folder.</li>
-      <li>Open it. macOS will refuse. That is expected. Leave the dialog, then click <strong>Open Anyway</strong> as below. You do this once.</li>
-      <li>Grant the permissions it asks for. Each one is optional and <a href="/permissions/">explained</a>. The app runs with any subset.</li>
-      <li>Press middle-click, or the shortcut. The spiral appears around the pointer.</li>
+      <li><strong>Drag it to Applications.</strong> Open the disk image, then drag VortexFlow across.</li>
+      <li><strong>Open it.</strong> The first time, macOS will say it cannot verify the developer. <a href="#gatekeeper">What to do then</a>.</li>
+      <li><strong>Choose what it may do.</strong> VortexFlow asks for each permission and says why. All are optional. <a href="/permissions/">What each one is for</a>.</li>
+      <li><strong>Press the wheel.</strong> Your open windows appear around the pointer. Point at one and let go.</li>
     </ol>
 
-    <h2 id="gatekeeper">Gatekeeper: "the developer cannot be verified"</h2>
-    <p>That sheet is expected. Click Open Anyway once. Then the app stays launchable.</p>
+    <h2 id="gatekeeper">When macOS says it cannot verify the developer</h2>
+    <p>This appears the first time only. VortexFlow is signed, but not notarized: notarizing means sending each build to Apple to be scanned, and it needs a paid Apple developer account. The developer has not done that, so macOS asks you to decide.</p>
     <ol class="steps">
-      <li>Open the app. macOS will refuse. Leave that dialog. Do not choose Move to Bin.</li>
-      <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to VortexFlow. Authenticate when asked.</li>
-      <li>Open the app again.</li>
+      <li><strong>Close the message.</strong> Choose Done, not Move to Bin.</li>
+      <li><strong>Open System Settings, then Privacy &amp; Security.</strong> Scroll down to Security. VortexFlow is named there.</li>
+      <li><strong>Choose Open Anyway.</strong> Confirm with your password or Touch ID. It opens normally from then on.</li>
     </ol>
-    <p>VortexFlow is open source. Apple has not notarized the download, so macOS asks you to confirm the first launch. On macOS 15, right-click → Open no longer skips this. See <a href="https://support.apple.com/en-us/guide/mac-help/mh40616/mac" rel="noopener">Apple's own documentation</a>. If you would rather not click Open Anyway on a binary you did not compile, build it below.</p>
+    <p>The button is there for about an hour after you try to open the app. If it has gone, open VortexFlow again. Apple describes the same steps in <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac" rel="noopener">its own guide</a>.</p>
 
-    <h2 id="source">Build from source</h2>
-    <p>This path never shows that sheet. The repository is a Swift package. Sparkle is the one third-party dependency, used for updates. You need macOS 15 or later and the Xcode command-line tools (<code>xcode-select --install</code>). The build script compiles the package, assembles the <code>.app</code> bundle, signs it on your machine, and with <code>--install</code> replaces the copy in Applications.</p>
-    <pre class="code"><span class="cm"># clone, build, install</span>
-git clone https://github.com/maheshauti96/VortexFlow.git
+    <h2 id="verify">Check the file first</h2>
+    <p>If you want to be sure you have the file we published, compare its SHA-256 checksum with this one.</p>
+    <p class="hash" data-release="sha256">a7785f95d82fb065da2ef8d675f6877856e68c2f4fbc12e47c5ab1587ff4767c</p>
+    <pre class="code" tabindex="0" aria-label="Terminal command">shasum -a 256 ~/Downloads/<span data-release="file">Vortexflow-2.1.0.dmg</span></pre>
+
+    <h2 id="source">Build it yourself</h2>
+    <p>The public repository currently builds version 1.0.1. For Adaptive Aurora, use the version 2.1 download above.</p>
+    <p>An app you build on your own Mac opens without the message. You need macOS 15 or later and Apple's command line tools (<code>xcode-select --install</code>).</p>
+    <pre class="code" tabindex="0" aria-label="Terminal commands">git clone https://github.com/maheshauti96/VortexFlow.git
 cd VortexFlow
-Scripts/build-app.sh --install
+Scripts/build-app.sh --install</pre>
+    <p>The last command replaces any copy in Applications. macOS ties permissions to the exact build, so it will ask again after each rebuild. To avoid that, run <code>Scripts/create-signing-certificate.sh</code> once before you build.</p>
+    <p><a class="more" href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a></p>
 
-<span class="cm"># run the tests</span>
-swift test</pre>
-    <p>A locally built app is signed with an ad-hoc identity by default, which means macOS ties its privacy permissions to that exact binary and asks again after every rebuild. If you plan to rebuild often, run <code>Scripts/create-signing-certificate.sh</code> once to create a stable local certificate; the build script picks it up automatically. To produce a disk image like the one on this page, run <code>Scripts/make-dmg.sh</code>.</p>
-    <p><a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">View the source on GitHub</a><span class="btn-count" data-stars></span></p>
-
-    <h2>Verify what you downloaded</h2>
-    <p>The SHA-256 of the current disk image is on this page. To check a file against it:</p>
-    <pre class="code">shasum -a 256 ~/Downloads/Vortexflow-*.dmg</pre>
-    <p>Or skip the binary and build the same code yourself.</p>
-
-    <h2>Uninstall</h2>
-    <p>Quit VortexFlow from the menu bar icon and drag it out of Applications. Its settings live in <code>~/Library/Preferences/io.vortexflow.Vortexflow.plist</code>; delete that too if you want no trace left. Nothing else is written anywhere.</p>
-
-    <p><a href="/permissions/">What the permissions are for</a> · <a href="/privacy/">Privacy</a> · <a href="/license/">License</a></p>
+    <h2 id="uninstall">Remove it</h2>
+    <p>Choose Quit from the VortexFlow menu in the menu bar, then drag the app to the Bin. Your settings and pins are in <code>~/Library/Preferences/io.vortexflow.Vortexflow.plist</code>. Delete that file too if you do not want to keep them.</p>
   </main>
+  <!-- site:footer -->
   <footer class="footer">
-    <div class="footer-inner">
-      <div>© 2026 VortexFlow contributors · MIT License</div>
-      <nav>
-        <a href="/">Home</a>
-        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    <div class="footer-in">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt="" loading="lazy"><span>VortexFlow</span></a>
+        <p>A window switcher for the Mac. Free, open source, MIT license.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-0">
+        <h2 id="footer-0">Product</h2>
+        <a href="/download/" aria-current="page">Download</a>
+        <a href="/#new">What's new</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/compare/">Compare</a>
+        <a href="/permissions/">Permissions</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-1">
+        <h2 id="footer-1">Read</h2>
         <a href="/blog/">Blog</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/download/#release-2-1">Release notes</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-2">
+        <h2 id="footer-2">Project</h2>
+        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Report a problem</a>
+        <a href="/download/#source">Build it yourself</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-3">
+        <h2 id="footer-3">Small print</h2>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://maheshauti.com/" rel="noopener">Built by Mahesh Auti</a>
+        <a href="/license/">License</a>
       </nav>
     </div>
+    <div class="footer-end">
+      <p>&copy; 2026 VortexFlow contributors. Built by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>.</p>
+      <p>Other app names and icons belong to their owners and are shown as examples.</p>
+    </div>
   </footer>
-  <script src="/js/site.js?v=20"></script>
+  <!-- /site:footer -->
 </body>
 </html>

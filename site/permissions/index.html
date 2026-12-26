@@ -6,93 +6,150 @@
   <title>Permissions · VortexFlow</title>
   <meta name="description" content="What Input Monitoring, Accessibility, Screen Recording, and Automation each do in VortexFlow, and what still works without them.">
   <link rel="canonical" href="https://vortexflow.io/permissions/">
+  <meta property="og:site_name" content="VortexFlow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vortexflow.io/permissions/">
+  <meta property="og:title" content="Permissions · VortexFlow">
+  <meta property="og:description" content="What Input Monitoring, Accessibility, Screen Recording, and Automation each do in VortexFlow, and what still works without them.">
+  <meta property="og:image" content="https://vortexflow.io/img/app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VortexFlow open on a Mac: windows arranged in a spiral around the pointer. Don't leave the pointer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Permissions · VortexFlow">
+  <meta name="twitter:description" content="What Input Monitoring, Accessibility, Screen Recording, and Automation each do in VortexFlow, and what still works without them.">
+  <meta name="twitter:image" content="https://vortexflow.io/img/app/share.jpg">
+  <!-- site:head -->
   <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
-  <meta name="theme-color" content="#f6f4f1">
-  <meta property="og:site_name" content="VortexFlow">
-  <meta property="og:title" content="Permissions · VortexFlow">
-  <meta property="og:description" content="What Input Monitoring, Accessibility, Screen Recording, and Automation each do in VortexFlow, and what still works without them.">
-  <meta property="og:url" content="https://vortexflow.io/permissions/">
-  <meta property="og:type" content="website">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:title" content="Permissions · VortexFlow">
-  <meta name="twitter:description" content="What Input Monitoring, Accessibility, Screen Recording, and Automation each do in VortexFlow, and what still works without them.">
-  <meta property="og:image" content="https://vortexflow.io/img/og-image.png?v=4">
-  <meta property="og:image:alt" content="Find the right window. Don't leave the pointer.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://vortexflow.io/img/og-image.png?v=4">
+  <meta name="theme-color" content="#f6f8fc">
   <meta name="color-scheme" content="light dark">
   <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
-  <link rel="stylesheet" href="/css/site.css?v=20">
+  <link rel="stylesheet" href="/css/site.css?v=10202e96">
+  <script src="/js/site.js?v=a57eeaa7" defer></script>
+  <!-- /site:head -->
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="/" aria-label="VortexFlow home">
-      <img src="/img/mark.svg?v=3" width="24" height="24" alt=""><span>VortexFlow</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="/blog/">Blog</a>
-      <a href="/case-studies/">Case studies</a>
-      <a href="/compare/">Compare</a>
+  <!-- site:header -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt=""><span>VortexFlow</span></a>
+      <div class="nav-links">
+        <a href="/#search">Search</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/#new">What's new</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="nav-icon nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener" aria-label="VortexFlow on GitHub" title="VortexFlow on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="nav-icon theme-toggle" type="button" data-theme-toggle aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/">Download</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
-    <a class="btn btn-download" href="/download/">Download</a>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
+      <a href="/#search">Search</a>
+      <a href="/#layouts">Layouts</a>
+      <a href="/#new">What's new</a>
+      <a href="/compare/">Compare</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    </nav>
   </header>
-  <main class="page wide">
+  <!-- /site:header -->
+  <main id="main" class="page text">
     <p class="eyebrow">macOS permissions</p>
     <h1>Grant only what you want. The rest still runs.</h1>
-    <p class="lead">VortexFlow asks for three permissions on first launch and explains each one. Automation is asked later, the first time tab search or site icons need it. Reopen the setup window any time from the menu bar icon.</p>
-    <div class="compare-wrap">
-      <table class="compare">
-        <thead>
-          <tr><th>Permission</th><th>What it does</th><th>Without it</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Input Monitoring</td>
-            <td>Noticing your mouse button, including extra buttons most utilities never see</td>
-            <td>Keyboard shortcut only</td>
-          </tr>
-          <tr>
-            <td>Accessibility</td>
-            <td>Listing individual windows, and raising the exact one you pick</td>
-            <td>Whole apps come forward instead of specific windows</td>
-          </tr>
-          <tr>
-            <td>Screen Recording</td>
-            <td>Live window thumbnails from ScreenCaptureKit</td>
-            <td>Cards show large app icons instead (Icon View)</td>
-          </tr>
-          <tr>
-            <td>Automation</td>
-            <td>Tab search and site icons, for browsers you actually use</td>
-            <td>Windows still switch; tabs are not searchable and site icons are not fetched</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <p class="lead">VortexFlow asks for three permissions when you set it up, and says what each one is for. A fourth, Automation, comes later, the first time it reads a browser's tabs. You can say no to any of them, and change your mind in System Settings.</p>
 
-    <h2>The purple indicator</h2>
-    <p>While Screen Recording is granted and thumbnails refresh, macOS may show that VortexFlow is accessing the screen. That is the system privacy indicator, not an upload. Thumbnails are not saved. If you would rather not see it, use Icon View. It needs no Screen Recording.</p>
+    <section>
+      <h2>Input Monitoring</h2>
+      <p>To notice your trigger button, and to let you type in the switcher.</p>
+      <dl class="setup">
+        <div><dt>What it reads</dt><dd>Clicks, scrolling and key presses. While the switcher is closed, keys pass straight through, and VortexFlow acts only on your shortcut. While it is open, keys are your search. Nothing you type is recorded.</dd></div>
+        <div><dt>Without it</dt><dd>The mouse button does nothing. The keyboard shortcut still opens the switcher, and you can point at a card and click. Typing to search, the arrow keys and the wheel depend on this permission too.</dd></div>
+      </dl>
+    </section>
 
-    <h2>Grant from the app, not the plus button</h2>
-    <p>macOS records privacy permissions against an app's code identity. Adding VortexFlow with the <code>+</code> button in System Settings is less reliable than letting the setup window ask the system directly. If a row never appears, leftover records from an old build are usually why; the README covers <code>tccutil reset</code>.</p>
+    <section>
+      <h2>Accessibility</h2>
+      <p>To list your windows one by one, and to bring forward the one you pick.</p>
+      <dl class="setup">
+        <div><dt>What it reads</dt><dd>The titles and positions of windows. In a browser, also its row of tabs, to tell which one is playing sound.</dd></div>
+        <div><dt>Without it</dt><dd>The whole app comes forward instead of the window you picked, and VortexFlow cannot close, move or tile windows for you.</dd></div>
+      </dl>
+    </section>
 
-    <p><a href="/privacy/">Privacy policy →</a></p>
+    <section>
+      <h2>Screen Recording</h2>
+      <p>For pictures of your windows in Grid, Strip and List, and next to a card's menu when you right-click it. macOS also keeps the titles of windows on other desktops behind this permission.</p>
+      <dl class="setup">
+        <div><dt>What it reads</dt><dd>Pictures of your windows, while the switcher is open. They are held in memory, never saved and never sent.</dd></div>
+        <div><dt>Without it</dt><dd>App icons instead of pictures. Cards in Spiral and Circular are icons either way. A window on another desktop, or in full screen, is missing until you have opened the switcher there once. After that VortexFlow remembers it until it quits.</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Automation</h2>
+      <p>To search the tabs of the browsers you use, and to show which site a browser window has open. macOS asks once for each browser, and once for Terminal.</p>
+      <dl class="setup">
+        <div><dt>What it reads</dt><dd>The titles and addresses of open tabs in that browser. In Terminal, the titles of its tabs.</dd></div>
+        <div><dt>Without it</dt><dd>The windows of that browser are still listed. Its tabs cannot be searched, and its cards show the browser icon without a site.</dd></div>
+      </dl>
+    </section>
+
+    <h2>When macOS says your screen is being viewed</h2>
+    <p>While Grid, Strip or List is drawing pictures, macOS may show in the menu bar that VortexFlow is looking at the screen. That is the system telling you the permission is in use. It is not an upload. If you would rather not see it, use Spiral or Circular, or choose App icon under Settings, Appearance, Each window shows.</p>
+
+    <h2>Let VortexFlow do the asking</h2>
+    <p>macOS ties each permission to the exact copy of an app. Adding VortexFlow by hand with the <kbd>+</kbd> button in System Settings is less reliable than letting its own setup ask. To open setup again, go to Settings, General, Setup, and choose Open Setup.</p>
+    <p>If VortexFlow never appears in one of the lists, records left by an older build are usually why. Quit it, run this in Terminal, and open it again. It clears every permission VortexFlow has, so macOS will ask for each one afresh.</p>
+    <pre class="code" tabindex="0" aria-label="Terminal command">tccutil reset All io.vortexflow.Vortexflow</pre>
+
+    <p class="actions after"><a class="more" href="/privacy/">Privacy policy</a> <a class="more" href="/blog/read-the-code/">Check it in the source</a></p>
   </main>
+  <!-- site:footer -->
   <footer class="footer">
-    <div class="footer-inner">
-      <div>© 2026 VortexFlow</div>
-      <nav>
-        <a href="/">Home</a>
+    <div class="footer-in">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt="" loading="lazy"><span>VortexFlow</span></a>
+        <p>A window switcher for the Mac. Free, open source, MIT license.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-0">
+        <h2 id="footer-0">Product</h2>
+        <a href="/download/">Download</a>
+        <a href="/#new">What's new</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/compare/">Compare</a>
+        <a href="/permissions/" aria-current="page">Permissions</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-1">
+        <h2 id="footer-1">Read</h2>
+        <a href="/blog/">Blog</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/download/#release-2-1">Release notes</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-2">
+        <h2 id="footer-2">Project</h2>
+        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Report a problem</a>
+        <a href="/download/#source">Build it yourself</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-3">
+        <h2 id="footer-3">Small print</h2>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://maheshauti.com/" rel="noopener">Built by Mahesh Auti</a>
+        <a href="/license/">License</a>
       </nav>
     </div>
+    <div class="footer-end">
+      <p>&copy; 2026 VortexFlow contributors. Built by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>.</p>
+      <p>Other app names and icons belong to their owners and are shown as examples.</p>
+    </div>
   </footer>
-  <script src="/js/site.js?v=20"></script>
+  <!-- /site:footer -->
 </body>
 </html>

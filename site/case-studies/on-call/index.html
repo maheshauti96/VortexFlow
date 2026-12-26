@@ -4,99 +4,165 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Three in the morning, one dashboard. · VortexFlow</title>
-  <meta name="description" content="A backend engineer on call: Terminal tabs named after hosts, Grafana in Chrome, a runbook in Notion, Slack. How a thumb button and three typed letters replaced the hunt.">
+  <meta name="description" content="An example setup for being on call: dashboards in Chrome, a Terminal tab for each host and a pinned runbook. A thumb button and three typed letters in place of the hunt.">
   <link rel="canonical" href="https://vortexflow.io/case-studies/on-call/">
+  <meta property="og:site_name" content="VortexFlow">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vortexflow.io/case-studies/on-call/">
+  <meta property="og:title" content="Three in the morning, one dashboard. · VortexFlow">
+  <meta property="og:description" content="An example setup for being on call: dashboards in Chrome, a Terminal tab for each host and a pinned runbook. A thumb button and three typed letters in place of the hunt.">
+  <meta property="og:image" content="https://vortexflow.io/img/app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VortexFlow open on a Mac: windows arranged in a spiral around the pointer. Don't leave the pointer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Three in the morning, one dashboard. · VortexFlow">
+  <meta name="twitter:description" content="An example setup for being on call: dashboards in Chrome, a Terminal tab for each host and a pinned runbook. A thumb button and three typed letters in place of the hunt.">
+  <meta name="twitter:image" content="https://vortexflow.io/img/app/share.jpg">
+  <!-- site:head -->
   <link rel="icon" href="/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="/img/favicon-32.png?v=3" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/img/apple-touch.png?v=3">
-  <meta name="theme-color" content="#f6f4f1">
-  <meta property="og:site_name" content="VortexFlow">
-  <meta property="og:title" content="Three in the morning, one dashboard. · VortexFlow">
-  <meta property="og:description" content="A backend engineer on call: Terminal tabs named after hosts, Grafana in Chrome, a runbook in Notion, Slack. How a thumb button and three typed letters replaced the hunt.">
-  <meta property="og:url" content="https://vortexflow.io/case-studies/on-call/">
-  <meta property="og:type" content="article">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:title" content="Three in the morning, one dashboard. · VortexFlow">
-  <meta name="twitter:description" content="A backend engineer on call: Terminal tabs named after hosts, Grafana in Chrome, a runbook in Notion, Slack. How a thumb button and three typed letters replaced the hunt.">
-  <meta property="og:image" content="https://vortexflow.io/img/og-image.png?v=4">
-  <meta property="og:image:alt" content="Find the right window. Don't leave the pointer.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://vortexflow.io/img/og-image.png?v=4">
+  <meta name="theme-color" content="#f6f8fc">
   <meta name="color-scheme" content="light dark">
   <script>(function(){var t="light";try{var s=localStorage.getItem("vf-theme");t=s==="light"||s==="dark"?s:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
-  <link rel="stylesheet" href="/css/site.css?v=20">
+  <link rel="stylesheet" href="/css/site.css?v=10202e96">
+  <script src="/js/site.js?v=a57eeaa7" defer></script>
+  <!-- /site:head -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Three in the morning, one dashboard.",
-    "description": "A backend engineer on call: Terminal tabs named after hosts, Grafana in Chrome, a runbook in Notion, Slack. How a thumb button and three typed letters replaced the hunt.",
+    "description": "An example setup for being on call: dashboards in Chrome, a Terminal tab for each host and a pinned runbook. A thumb button and three typed letters in place of the hunt.",
+    "articleSection": "Example setups",
+    "genre": "Illustrative example",
     "url": "https://vortexflow.io/case-studies/on-call/",
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-05",
-    "image": "https://vortexflow.io/img/og-image.png?v=4",
+    "dateModified": "2026-12-25",
+    "image": "https://vortexflow.io/img/app/share.jpg",
     "mainEntityOfPage": "https://vortexflow.io/case-studies/on-call/",
     "author": {
       "@type": "Organization",
-      "name": "VortexFlow"
+      "name": "VortexFlow",
+      "url": "https://vortexflow.io/"
     },
     "publisher": {
       "@type": "Organization",
       "name": "VortexFlow",
       "url": "https://vortexflow.io/",
-      "logo": "https://vortexflow.io/img/mark.svg?v=3"
+      "logo": "https://vortexflow.io/img/app-icon.png"
     }
   }
   </script>
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="/" aria-label="VortexFlow home">
-      <img src="/img/mark.svg?v=3" width="24" height="24" alt=""><span>VortexFlow</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="/blog/">Blog</a>
-      <a href="/case-studies/">Case studies</a>
-      <a href="/compare/">Compare</a>
+  <!-- site:header -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt=""><span>VortexFlow</span></a>
+      <div class="nav-links">
+        <a href="/#search">Search</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/#new">What's new</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="nav-icon nav-github" href="https://github.com/maheshauti96/VortexFlow" rel="noopener" aria-label="VortexFlow on GitHub" title="VortexFlow on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="nav-icon theme-toggle" type="button" data-theme-toggle aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/download/">Download</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to the dark theme" title="Switch to the dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
-    <a class="btn btn-download" href="/download/">Download</a>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
+      <a href="/#search">Search</a>
+      <a href="/#layouts">Layouts</a>
+      <a href="/#new">What's new</a>
+      <a href="/compare/">Compare</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">GitHub</a>
+    </nav>
   </header>
-  <main class="page prose">
-    <p class="eyebrow"><a href="/case-studies/">Case study</a> · Engineering</p>
-    <h1>Three in the morning, one dashboard.</h1>
-    <p class="lead">A backend engineer on a payments team gets paged at 3:10 a.m. Eleven windows are open from the evening. The one that matters is a Grafana tab whose title she can almost remember.</p>
-    <p class="byline">3 September 2026</p>
-
-    <h2>The desk</h2>
-    <p>Priya carries the pager one week in six. Her laptop at night has a shape: Apple Terminal with a tab shelled into each of three production hosts, Chrome with a dozen Grafana and Datadog tabs left open since the last incident, the team runbook in Notion, Slack with the incident channel, and whatever she was reading before bed. All of it on a laptop screen, no monitor, in the dark.</p>
-    <h2>The problem</h2>
-    <p>The page says <em>p99 latency, checkout</em>. She knows there is a latency dashboard already open. The hunt used to go: Cmd-Tab to Chrome, the wrong Chrome, the one with the recipe, Cmd-` to the other window, scan twenty tab titles at ten-point type, give up, open a new tab, type the Grafana URL from memory, wait for it to load. Two minutes she will not get back, at 3 a.m., while a payment queue backs up.</p>
-    <h2>What changed</h2>
-    <p>Now she presses the front thumb button she mapped in <a href="/">VortexFlow</a> and types <code>lat</code>. The spiral collapses to two cards: the Grafana tab titled "Latency, checkout" and a Datadog tab that mentions latency in its path. The first is already selected because it is the one she looked at most recently. Return. She is on the graph before the second Slack message arrives.</p>
-    <p>Then <code>prod-db</code>. Terminal's tabs are named after the host they are shelled into, so the spiral offers the exact session she wants rather than "Terminal." Then <code>runb</code>, the runbook. Then a hold-and-release of the button to bounce back to the graph. She has not used Cmd-Tab, and her eyes have not left the part of the screen she was reading.</p>
-    <p>The runbook and the incident channel are pinned into the spiral as links, so on a quiet week when neither is open, a tap still puts them one card away. When the incident closes she right-clicks the card for the Chrome window full of dashboards and picks <em>Minimize</em>; it is out of the recency order until the next page brings it back.</p>
-    <h2>The setup</h2>
-    <dl class="setup"><div><dt>Trigger</dt><dd>Front thumb button on a Logitech mouse, found with Detect Button. Middle click left alone so links still open in new tabs.</dd></div><div><dt>Layout</dt><dd>Spiral. Icons only, so Screen Recording was never granted on a work laptop.</dd></div><div><dt>Pins</dt><dd>Runbook (Notion link) · #incidents (Slack link) · PagerDuty</dd></div><div><dt>Search habit</dt><dd><code>lat</code>, <code>prod-db</code>, <code>runb</code>, the first three letters of whatever she can remember.</dd></div></dl>
-    <h2>What it did not fix</h2>
-    <p>She still gets paged. The dashboards are still where the answers are, and the answers are still hard. What went away is the two minutes between the page and the graph, and landing in the recipe tab instead of Grafana.</p>
-    <p class="micro composite-note">A composite: the desk, the windows and the setup are drawn from how people actually use VortexFlow, but the person is a stand-in and nothing here is a testimonial. If this is your desk, <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">tell us what we got wrong</a>.</p>
-    <p><a class="btn btn-primary" href="/download/">Download VortexFlow</a> <a class="btn btn-ghost" href="https://github.com/maheshauti96/VortexFlow" rel="noopener">View on GitHub</a></p>
-    <p><a href="/case-studies/design-review/">Next: Forty artboards and a stylus. →</a></p>
+  <!-- /site:header -->
+  <main id="main" class="page reading">
+    <article class="prose">
+      <header class="article-head">
+        <p class="eyebrow"><a href="/case-studies/">Case studies</a> · Example setup · Engineering</p>
+        <h1>Three in the morning, one dashboard.</h1>
+        <p class="lead">You are on call and the pager goes off at three in the morning. Eleven windows are open from the evening. The one that matters is a Grafana tab whose title you can almost remember.</p>
+        <p class="byline"><time datetime="2026-09-03">3 September 2026</time><span>Updated <time datetime="2026-12-25">25 December 2026</time></span></p>
+      </header>
+      <aside class="note" aria-label="About this example">
+        <p><strong>An example, not a customer.</strong> The person, the names and the windows are made up to show how the settings work together. What the app does is real.</p>
+      </aside>
+      <h2>The desk</h2>
+      <p>Terminal, with a tab for each of three production hosts. Chrome, with a dozen dashboards left open since the last incident. The runbook in Notion, the incident channel in Slack, and whatever you were reading before bed. One laptop screen, no monitor, in the dark.</p>
+      <h2>The problem</h2>
+      <p>The page says <em>p99 latency, checkout</em>, and a latency dashboard is already open somewhere. The usual hunt is Cmd-Tab to Chrome, the wrong Chrome, Cmd-` to the other window, a row of tab titles too short to read, and then a new tab and an address typed from memory while the payment queue backs up.</p>
+      <h2>How it goes</h2>
+      <p>Press the button and type <code>lat</code>. <a href="/">VortexFlow</a> looks through window titles, tab titles, sites and paths, and puts the best match first. Here that is the Grafana tab called "Latency, checkout", ahead of a Datadog tab that only has latency in its address. Press Return and you are on the graph.</p>
+      <p>Then <code>prod</code>. Terminal tabs are listed by their title, so give each one the name of its host and the switcher offers the session you want, rather than just "Terminal". Then <code>runb</code>, for the runbook. To go back and forth between the last two windows, hold the button and let go. There is nothing to type.</p>
+      <p>The runbook and the incident channel are pinned as links, so they sit inside the spiral even in a quiet week when neither is open. When it is over, point at the window full of dashboards and press <span class="keys"><kbd>⌘</kbd><kbd>M</kbd></span> to put it away.</p>
+      <h2>The setup</h2>
+      <dl class="setup">
+        <div><dt>Trigger</dt><dd>A thumb button, set with Detect Button. The wheel click stays as it was, so it still opens links in new tabs.</dd></div>
+        <div><dt>Layout</dt><dd>Spiral. It shows icons, so it works without Screen Recording on a work laptop.</dd></div>
+        <div><dt>Automation</dt><dd>Allowed for Chrome and Terminal, so their tabs can be searched. macOS asks the first time.</dd></div>
+        <div><dt>Pins</dt><dd>Runbook, incident channel and pager, all links.</dd></div>
+        <div><dt>Never show</dt><dd>Music and Calendar. They are always open, and never the answer at three in the morning.</dd></div>
+      </dl>
+      <h2>What it does not fix</h2>
+      <p>You still get paged, and the answers are still hard. This is only about the stretch between the page and the graph.</p>
+    </article>
+    <aside class="article-end" aria-label="Get VortexFlow">
+      <p>VortexFlow is a free, open source window switcher for macOS 15 or later.</p>
+      <p class="actions"><a class="more" href="/download/">Download it</a> <a class="more" href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Read the source</a></p>
+    </aside>
+    <nav class="article-nav" aria-label="More example setups">
+      <a rel="next" href="/case-studies/design-review/"><span>Next</span>Forty artboards and a stylus.</a>
+    </nav>
   </main>
+  <!-- site:footer -->
   <footer class="footer">
-    <div class="footer-inner">
-      <div>© 2026 VortexFlow</div>
-      <nav>
-        <a href="/case-studies/">Case studies</a>
+    <div class="footer-in">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/img/mark-80.png" width="28" height="28" alt="" loading="lazy"><span>VortexFlow</span></a>
+        <p>A window switcher for the Mac. Free, open source, MIT license.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-0">
+        <h2 id="footer-0">Product</h2>
+        <a href="/download/">Download</a>
+        <a href="/#new">What's new</a>
+        <a href="/#layouts">Layouts</a>
+        <a href="/compare/">Compare</a>
+        <a href="/permissions/">Permissions</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-1">
+        <h2 id="footer-1">Read</h2>
         <a href="/blog/">Blog</a>
+        <a href="/case-studies/" aria-current="true">Case studies</a>
+        <a href="/download/#release-2-1">Release notes</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-2">
+        <h2 id="footer-2">Project</h2>
+        <a href="https://github.com/maheshauti96/VortexFlow" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/maheshauti96/VortexFlow/issues" rel="noopener">Report a problem</a>
+        <a href="/download/#source">Build it yourself</a>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-3">
+        <h2 id="footer-3">Small print</h2>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://maheshauti.com/" rel="noopener">Built by Mahesh Auti</a>
+        <a href="/license/">License</a>
       </nav>
     </div>
+    <div class="footer-end">
+      <p>&copy; 2026 VortexFlow contributors. Built by <a href="https://maheshauti.com/" rel="noopener">Mahesh Auti</a>.</p>
+      <p>Other app names and icons belong to their owners and are shown as examples.</p>
+    </div>
   </footer>
-  <script src="/js/site.js?v=20"></script>
+  <!-- /site:footer -->
 </body>
 </html>
